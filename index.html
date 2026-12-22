@@ -3,27 +3,28 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Raj Khatri — Applied AI Engineer | Industrial AI &amp; GenAI</title>
-<meta name="description" content="GenAI engineer. Built a plant-health agent: 95.6% of fault runs detected at ~1 false alert/day, with root-cause diagnosis a person approves.">
+<title>Raj Khatri — GenAI Engineer | AI Risk &amp; Governance</title>
+<meta name="description" content="GenAI engineer building auditable AI: governed RAG for compliance questions, a risk agent that declines without evidence, and early-warning detection.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Raj Khatri — Applied AI Engineer | Industrial AI &amp; GenAI">
-<meta property="og:description" content="Early fault detection and evidence-based root-cause diagnosis for a simulated chemical plant, with an LLM agent that explains and a person who approves. Plus a supplier-quality agent and a governed RAG system.">
+<meta property="og:title" content="Raj Khatri — GenAI Engineer | AI Risk &amp; Governance">
+<meta property="og:description" content="A governed RAG system that grades each compliance answer by its sources, a supplier risk agent that declines without evidence, and early-warning detection with human approval. All live, each with a pre-registered evaluation.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://rajkhatri08.github.io/">
 <meta property="og:url" content="https://rajkhatri08.github.io/">
 <meta property="og:site_name" content="Raj Khatri">
-<meta property="og:image" content="https://rajkhatri08.github.io/og.png?v=3">
+<meta property="og:image" content="https://rajkhatri08.github.io/og.png?v=5">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Raj Khatri, GenAI engineer: a plant-health and root-cause agent, a supplier-quality agent and a governed RAG system.">
-<meta name="twitter:title" content="Raj Khatri — Applied AI Engineer | Industrial AI &amp; GenAI">
-<meta name="twitter:description" content="GenAI engineer. Built a plant-health agent: 95.6% of fault runs detected at ~1 false alert/day, with root-cause diagnosis a person approves.">
-<meta name="twitter:image" content="https://rajkhatri08.github.io/og.png?v=3">
+<meta property="og:image:alt" content="Raj Khatri, GenAI engineer: a governed RAG system for compliance questions, a supplier risk agent and early-warning detection.">
+<meta name="twitter:title" content="Raj Khatri — GenAI Engineer | AI Risk &amp; Governance">
+<meta name="twitter:description" content="GenAI engineer building auditable AI: governed RAG for compliance questions, a risk agent that declines without evidence, and early-warning detection.">
+<meta name="twitter:image" content="https://rajkhatri08.github.io/og.png?v=5">
 <meta name="theme-color" content="#0B1120">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230B1120'/%3E%3Ccircle cx='16' cy='16' r='11' fill='none' stroke='%23D9A24B' stroke-width='1.5' opacity='.7'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23D9A24B'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hedvig+Letters+Serif&display=swap" rel="stylesheet">
 <style>
 /* ═══════════════════════════════════════════════════════════
    Raj Khatri — portfolio
@@ -662,29 +663,6 @@ p, li, figcaption{ text-wrap:pretty; }
   .cover-chips span{ margin-top:0; font-size:11px; letter-spacing:.1em; }
 }
 
-/* ═══ Hero chart: a sensor trace drifting across its limit (the plant agent's story) ═══ */
-.hz-grid{ stroke:var(--edge); stroke-width:1; opacity:.45; }
-.hz-limit{ stroke:var(--rule); stroke-width:1.4; stroke-dasharray:8 7; }
-.hz-tag{ font-family:var(--mono); font-size:19px; fill:var(--label); letter-spacing:.04em; }
-.hz-pre, .hz-post{ fill:none; stroke-linecap:round; stroke-linejoin:round; stroke-width:2.6; stroke-dasharray:1; stroke-dashoffset:0; }
-.hz-pre{ stroke:var(--soft); opacity:.9; }
-.hz-post{ stroke:var(--brass); }
-.hz-ring{ fill:none; stroke:var(--brass); stroke-width:1.8; opacity:.9; }
-.hz-dot{ fill:var(--brass); }
-.hz-note{ font-family:var(--mono); font-size:20px; fill:var(--brass); }
-@media (max-width:560px){
-  .hz-pre, .hz-post{ stroke-width:3.6; }
-  .hz-tag, .hz-note{ font-size:22px; }
-  .hero .eyebrow{ letter-spacing:.18em; }
-}
-@media (prefers-reduced-motion:no-preference){
-  .hz-pre { animation:hz-draw 1.5s cubic-bezier(.4,0,.2,1) .35s both; }
-  .hz-post{ animation:hz-draw .7s cubic-bezier(.4,0,.2,1) 1.8s both; }
-  .hz-mark{ animation:hz-in .45s ease-out 2.3s both; }
-}
-@keyframes hz-draw{ from{ stroke-dashoffset:1; } to{ stroke-dashoffset:0; } }
-@keyframes hz-in{ from{ opacity:0; } to{ opacity:1; } }
-
 /* ═══ Folded deep dives — the two earlier projects keep their cover and
    one diagram in view; the full write-up opens on demand. Native <details>:
    no JS, and find-in-page still reaches the folded text. ═══ */
@@ -738,6 +716,463 @@ p, li, figcaption{ text-wrap:pretty; }
 .now-list b{ font-family:var(--mono); font-size:11px; font-weight:500; letter-spacing:.12em; text-transform:uppercase; color:var(--text); padding-top:3px; }
 .now-list span{ color:var(--soft); line-height:1.6; }
 @media (max-width:640px){ .now-list li{ grid-template-columns:1fr; } }
+
+/* ═══ Dec 2026: RAG leads; the plant case study folds ═══ */
+/* the lead project's pills sit on a raised section, as the plant's did */
+#system .pill{ background:var(--base); }
+/* the step that decides, marked like the plant flow's approval step */
+.flow li.key{ border-color:color-mix(in srgb, var(--acc) 55%, var(--edge)); box-shadow:inset 0 2px 0 var(--acc); }
+/* RAG chart, drawn in HTML so its labels stay readable on a phone */
+.gov{ max-width:560px; background:var(--base); border:1px solid var(--edge); border-radius:12px; padding:20px 20px 18px; font-family:var(--mono); }
+.gov p{ margin:0; }
+.gov-cap{ font-size:10.5px; line-height:1.5; letter-spacing:.16em; text-transform:uppercase; color:var(--teal); }
+.gov-q{ font-size:11px; line-height:1.6; color:var(--soft); padding-top:6px; }
+.gov-row{ margin-top:18px; }
+.gov-top{ display:flex; justify-content:space-between; align-items:baseline; gap:12px; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--text); }
+.gov-top b{ font-weight:500; }
+.gov-top span{ color:var(--soft); letter-spacing:0; }
+.gov-track{ height:12px; margin:7px 0; border-radius:3px; background:var(--raised-2); overflow:hidden; }
+.gov-track i{ display:block; height:100%; border-radius:3px; }
+.gov-row.veto .gov-track i{ background:var(--faint); opacity:.55; }
+.gov-row.ok .gov-track i{ background:var(--teal); }
+.gov-row > p{ font-size:10px; line-height:1.6; letter-spacing:.1em; text-transform:uppercase; }
+.gov-row.veto > p{ color:var(--danger); }
+.gov-row.ok > p{ color:var(--teal); }
+.gov-out{ display:grid; gap:10px; margin:18px 0 0; padding-top:16px; border-top:1px solid var(--edge); }
+.gov-out > div{ display:grid; grid-template-columns:46px 1fr; align-items:start; gap:10px; }
+.gov-out dt{ font-size:10.5px; line-height:22px; letter-spacing:.08em; text-transform:uppercase; color:var(--text); }
+.gov-out dd{ margin:0; display:flex; align-items:flex-start; gap:10px; }
+.gov-out dd span{ font-size:11px; line-height:1.6; color:var(--soft); padding-top:2px; }
+.gov-badge{ flex:none; width:66px; padding:0; font-size:10px; font-weight:500; line-height:20px; letter-spacing:.14em; text-transform:uppercase; text-align:center; color:var(--bright); background:var(--raised-2); border:1px solid var(--soft); border-radius:3px; }
+.gov-badge.gap{ border-color:var(--danger); }
+@media print{ .gov{ background:#fff !important; } }
+/* a folded case study needs no rule of its own under the summary */
+.more > .case{ margin-top:0; border-top:0; }
+.more > .case > .case-row:last-child{ border-bottom:0; }
+/* links in a case-study footnote: a full-height target */
+.case-note .tl{ color:var(--acc-lt); border-bottom-color:color-mix(in srgb, var(--acc) 45%, transparent); padding:4px 0 2px; margin:1px 0; }
+
+/* ═══════════════════════════════════════════════════════════
+   Premium pass — Dec 2026
+   One idea: the page reads like an assurance report.
+   · Claims are set in a serif, commentary in a sans, and only machine
+     output (figures a program produced, ids, distances) is monospaced.
+   · Gilt marks things — rules, underlines, figures. It never fills.
+   · Labels are sentence case; nothing is tracked-out capitals.
+   · The one loud element is the recorded answer in the hero, on paper.
+   Architecture rules at the top of this file still hold: no scroll
+   listeners, no observers, no backdrop-filter, no vh in layout.
+   ═══════════════════════════════════════════════════════════ */
+
+:root{
+  --display:"Hedvig Letters Serif","Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
+  --ivory:#F3EEE2;
+  --hair:rgba(148,163,201,.17);        /* hairline that works on every surface */
+  --hair-2:rgba(148,163,201,.30);
+  --teal:#62BFC4;   --teal-lt:#B7E4E6;
+  --violet:#A99DF3; --violet-lt:#D7D0FB;
+  --danger:#D38BA1;
+  --paper:#F3EEE2; --paper-ink:#141B2D; --paper-text:#232B40; --paper-soft:#4D5771;
+  --paper-rule:#D9D1BF; --paper-gilt:#7F5A0E; --paper-ok:#1E6E4F; --paper-late:#A03A5A;
+  --read:62ch;
+}
+
+body{ font-size:17px; line-height:1.65; }
+h1,h2,h3{ font-weight:600; }
+::selection{ background:var(--ivory); color:#0B1120; }
+
+/* every serif setting: one weight, no synthesised bold or italic */
+.mark,.hero h1,.lede,.sec h2,.num,.n b,.q p,.copy p:first-child,.cover-title,.cover-chips b,.cover-fig b,
+.card h3,.results dd b,.case-k span,.flow li b::before,.points li::before,.rec-q,
+.reach-card figcaption b,.motto,.sheet > a{
+  font-family:var(--display); font-weight:400; font-style:normal; font-synthesis:none;
+  font-variant-numeric:lining-nums; font-optical-sizing:auto;
+}
+
+/* the reviewer's underline: emphasis is marked, not recoloured */
+.lede em,.q p em,.copy p:first-child strong{
+  font-style:normal; font-weight:400; color:inherit;
+  text-decoration:underline; text-decoration-color:var(--brass);
+  text-decoration-thickness:max(1.5px,.045em); text-underline-offset:.16em; text-decoration-skip-ink:auto;
+}
+
+/* ── top bar ─────────────────────────────────────────────── */
+.bar{ background:var(--ink); border-bottom-color:var(--hair); }
+.bar-in{ padding:13px var(--s4); }
+.mark{ font-size:22px; letter-spacing:-.012em; color:var(--ivory); padding:2px 0; }
+.nav{ gap:26px; }
+.nav a{ position:relative; display:inline-block; padding:7px 0; font-family:var(--sans); font-size:14px; letter-spacing:0; color:var(--soft); transition:color .18s ease; }
+.nav a::after{ content:""; position:absolute; left:0; right:0; bottom:2px; height:1px; background:var(--brass); transform:scaleX(0); transform-origin:left center; transition:transform .28s cubic-bezier(.2,.7,.3,1); }
+.rail{ border-left-color:var(--hair); }
+.ib{ border-radius:9px; }
+.burger,.sheet-x{ border-color:var(--hair-2); border-radius:10px; }
+@media (max-width:1040px){ .nav{ gap:20px; } }
+@media (max-width:640px){ .bar-in{ padding:11px var(--s3); } }
+.sheet{ background:var(--ink); align-items:flex-start; justify-content:center; padding:0 var(--s4); gap:0; }
+.sheet > a{ font-size:clamp(1.7rem,6.4vw,2.1rem); letter-spacing:-.015em; line-height:1.15; color:var(--ivory); padding:9px 0; }
+.sheet-rail{ margin-top:var(--s4); gap:8px; margin-left:-12px; }
+.sheet-rail .ib{ width:46px; height:46px; padding:0; font-size:20px; color:var(--soft); }   /* the menu's link padding had squeezed these icons to nothing */
+@media (max-height:620px){ .sheet > a{ font-size:1.5rem; padding:6px 0; } .sheet-rail{ margin-top:var(--s3); } }
+
+/* ── buttons: ivory is the one fill on the page ──────────── */
+.btn{ font-family:var(--sans); font-size:15px; font-weight:500; letter-spacing:0; padding:13px 20px; border-radius:10px; gap:8px;
+  transition:transform .18s cubic-bezier(.2,.7,.3,1), background-color .18s ease, border-color .18s ease, color .18s ease; }
+.btn .icon{ font-size:15px; }
+.btn::after{ display:none; }
+.btn-fill,#system .btn-fill,#agent .btn-fill{
+  background:var(--ivory); border-color:var(--ivory); color:#0B1120; font-weight:600;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.75), 0 10px 24px -14px rgba(0,0,0,.9);
+}
+.btn-ghost{ background:rgba(148,163,201,.045); border-color:var(--hair-2); color:var(--text); }
+.btn.ok{ background:var(--ok-edge); border-color:var(--ok-edge); color:var(--on-ok); box-shadow:none; }
+.btn:active{ transform:translateY(1px); }
+
+.tl{ transition:color .18s ease, border-color .18s ease; }
+.tl:active{ transform:none; }
+
+@media (hover:hover) and (pointer:fine){
+  .btn:hover{ transform:translateY(-1px); }
+  .btn-fill:hover,#system .btn-fill:hover,#agent .btn-fill:hover{ background:#fff; border-color:#fff; }
+  .btn-ghost:hover{ background:rgba(148,163,201,.10); border-color:rgba(148,163,201,.5); color:var(--ivory); }
+  .ib:hover{ transform:none; color:var(--ivory); background:rgba(148,163,201,.08); border-color:transparent; }
+  .nav a:hover{ color:var(--ivory); transform:none; }
+  .nav a:hover::after{ transform:scaleX(1); }
+  .mark:hover{ color:#fff; }
+  .sheet a:hover{ color:#fff; }
+  .tl:hover{ color:var(--ivory); border-bottom-color:var(--brass); transform:none; }
+  /* cards and covers are not links, so they no longer lift like one */
+  .card:hover{ transform:none; background:var(--raised); border-color:var(--hair); }
+  .now-card:hover{ background:transparent; border-color:var(--hair-2); }
+  .cover:hover{ transform:none; border-color:var(--hair); }
+}
+
+/* ── labels: sentence case, in the reading face ──────────── */
+.eyebrow{ font-family:var(--sans); font-size:14px; font-weight:500; letter-spacing:0; text-transform:none; color:var(--soft); gap:12px; margin:0 0 18px; }
+.eyebrow::before{ width:22px; }
+
+/* ── hero ────────────────────────────────────────────────── */
+.hero{
+  padding:52px 0 0;
+  background:
+    radial-gradient(ellipse 46% 62% at 80% 40%, rgba(92,116,190,.20), transparent 70%),
+    radial-gradient(ellipse 40% 34% at 0% 100%, rgba(217,162,75,.05), transparent 64%);
+}
+.hero-in{ grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr); gap:44px 64px; align-items:start; padding-bottom:64px; }
+.hero-main{ display:flex; flex-direction:column; align-items:flex-start; min-width:0; }
+.hero h1{
+  order:-2; margin:0 0 2px; padding:0;
+  font-size:clamp(1.72rem,.9vw + 1.45rem,2.2rem); line-height:1.15; letter-spacing:-.014em;
+  background:none; -webkit-text-fill-color:currentColor; color:var(--ivory);
+}
+.hero .eyebrow{ order:-1; margin:0 0 30px; font-size:15px; letter-spacing:0; }
+.hero .eyebrow::before{ content:none; }
+.lede{
+  font-size:clamp(1.9rem,1.9vw + 1rem,2.5rem); line-height:1.1; letter-spacing:-.024em;
+  color:var(--ivory); max-width:15em; margin:0 0 22px;
+}
+.thesis{ font-size:1.06rem; line-height:1.6; color:var(--soft); max-width:50ch; margin:0 0 30px; padding-left:0; border-left:0; }
+.acts{ gap:10px; }
+
+.facts{
+  align-self:stretch; list-style:none; margin:34px 0 0; padding:18px 0 0;
+  display:grid; grid-template-columns:minmax(0,1fr); gap:7px;
+  border-top:1px solid var(--hair);
+}
+.facts li{ font-size:14px; line-height:1.5; color:var(--soft); }
+.facts b{ font-weight:600; color:var(--text); margin-right:10px; }
+.facts .avail b{ color:var(--green); }
+.facts .avail b::before{ content:""; display:inline-block; width:7px; height:7px; border-radius:50%; background:var(--green); margin-right:9px; vertical-align:1px; }
+.avail::before{ content:none; }
+
+/* the exhibit: one recorded answer, on paper */
+.exhibit{ position:relative; isolation:isolate; margin:0; min-width:0; }
+.record{
+  position:relative; color:var(--paper-ink);
+  background-color:var(--paper); background-image:linear-gradient(180deg,#F8F4EB 0%,#EEE8DA 100%);
+  border-radius:14px; padding:28px 30px 22px;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.85), 0 46px 80px -42px rgba(0,0,0,.85), 0 18px 34px -22px rgba(0,0,0,.6);
+}
+.record::before{ content:""; position:absolute; inset:12px -9px -9px 12px; z-index:-1; border-radius:14px; background:#CBC3B0; transform:rotate(1.3deg); transform-origin:70% 60%; }
+.rec-q{ font-size:1.42rem; line-height:1.2; letter-spacing:-.014em; color:var(--paper-ink); margin:0 0 14px; text-wrap:balance; }
+.rec-a p{ font-size:14.5px; line-height:1.58; color:var(--paper-text); margin:0 0 9px; text-wrap:pretty; }
+.rec-a p:last-child{ margin-bottom:0; }
+.cite{ font-family:var(--mono); font-size:.84em; font-weight:500; color:var(--paper-gilt); white-space:nowrap; padding:1px 3px; margin:0 -3px 0 -2px; border-radius:4px; transition:background-color .15s ease; }
+.rec-src{ list-style:none; margin:16px 0 0; padding:10px 0 0; border-top:1px solid var(--paper-rule); }
+.rec-src li{ display:grid; grid-template-columns:24px minmax(0,1fr) auto; gap:8px; align-items:baseline; margin:0 -8px; padding:5px 8px; border-radius:6px; font-size:13.5px; line-height:1.4; color:var(--paper-text); transition:background-color .15s ease; }
+.rec-n{ font-family:var(--mono); font-size:12px; font-weight:500; color:var(--paper-gilt); }
+.rec-st{ font-size:12.5px; font-weight:600; white-space:nowrap; }
+.rec-st::before{ content:""; display:inline-block; width:6px; height:6px; border-radius:50%; background:currentColor; margin-right:7px; vertical-align:1px; }
+.rec-st.ok{ color:var(--paper-ok); }
+.rec-st.late{ color:var(--paper-late); }
+.rec-out{ margin:10px 0 0; padding:14px 0 0; border-top:1px solid var(--paper-rule); display:grid; gap:9px; }
+.rec-out > div{ display:grid; grid-template-columns:44px minmax(0,1fr); gap:10px; align-items:start; }
+.rec-out dt{ font-size:12.5px; font-weight:600; line-height:20px; color:var(--paper-soft); }
+.rec-out dd{ margin:0; display:flex; align-items:flex-start; gap:10px; min-width:0; }
+.rec-out code{ font-family:var(--mono); font-size:11.5px; line-height:1.55; color:var(--paper-soft); overflow-wrap:anywhere; padding-top:1px; }
+.tier{ flex:none; width:62px; font-family:var(--mono); font-size:10.5px; font-weight:500; line-height:20px; letter-spacing:.14em; text-align:center; border-radius:4px; }
+.tier.silver{ color:#1B2233; background-color:#D3D8E2; background-image:linear-gradient(180deg,#ECEEF3,#BDC4D2); box-shadow:inset 0 0 0 1px rgba(27,34,51,.2), inset 0 1px 0 rgba(255,255,255,.8); }
+.tier.gap{ color:#8F2F4E; background-color:#F6E3E8; box-shadow:inset 0 0 0 1px rgba(160,58,90,.4); }
+.exhibit figcaption{ margin:24px 2px 0; font-size:13.5px; line-height:1.55; color:var(--label); max-width:54ch; }
+.exhibit figcaption .tl{ color:var(--text); border-bottom-color:var(--rule); padding:3px 0 2px; }
+@media (hover:hover) and (pointer:fine){
+  /* point at a citation and its source answers, and the other way round */
+  .record:has(.c1:hover) .s1,.record:has(.s1:hover) .c1,
+  .record:has(.c2:hover) .s2,.record:has(.s2:hover) .c2{ background-color:rgba(127,90,14,.16); }
+  .exhibit figcaption .tl:hover{ color:var(--ivory); border-bottom-color:var(--brass); }
+}
+
+@media (max-width:1100px){ .hero-in{ gap:44px 48px; } }
+@media (max-width:900px){
+  .hero{ padding:40px 0 0; }
+  .hero-in{ grid-template-columns:minmax(0,1fr); gap:44px; padding-bottom:56px; }
+  .exhibit{ max-width:560px; }
+  .record::before{ inset:10px -6px -8px 10px; }
+}
+@media (max-width:560px){
+  .hero{ padding:28px 0 0; }
+  .hero .eyebrow{ margin-bottom:22px; font-size:14.5px; }
+  .lede{ margin-bottom:18px; }
+  .thesis{ font-size:1rem; margin-bottom:22px; }
+  .facts{ gap:10px; margin-top:26px; }
+  .facts b{ display:block; margin-right:0; }
+  .record{ padding:22px 20px 18px; }
+  .rec-q{ font-size:1.32rem; }
+  .rec-src li{ grid-template-columns:24px minmax(0,1fr); }
+  .rec-st{ grid-column:2; }
+}
+
+/* ── key figures ─────────────────────────────────────────── */
+.band{ border-top-color:var(--hair); border-bottom-color:var(--hair); }
+.band-label{ font-family:var(--sans); font-size:13.5px; letter-spacing:0; text-transform:none; color:var(--label); padding:26px 0 4px; }
+.band-n{ grid-template-columns:repeat(5,minmax(0,1fr)); }
+.n{ display:block; padding:22px 26px 30px; border:0; border-left:1px solid var(--hair); color:inherit; text-decoration:none; }
+.n:first-child{ border-left:0; padding-left:0; }
+.n:last-child{ padding-right:0; }
+.n b{ font-size:clamp(2.1rem,1.5vw + 1.5rem,2.75rem); line-height:1.05; letter-spacing:-.022em; margin-bottom:12px; }
+.n span{ font-family:var(--sans); font-size:13.5px; letter-spacing:0; text-transform:none; line-height:1.45; color:var(--soft); max-width:23ch; transition:color .18s ease; }
+@media (hover:hover) and (pointer:fine){ .n:hover span{ color:var(--ivory); } }
+@media (max-width:1020px){
+  .band-n{ grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .n:nth-child(3n+1){ border-left:0; padding-left:0; }
+  .n:nth-child(n+4){ border-top:1px solid var(--hair); }
+  .n:nth-child(3n){ padding-right:0; }
+}
+@media (max-width:620px){
+  .band-n{ grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .n,.n:nth-child(3n+1),.n:nth-child(3n){ border-left:1px solid var(--hair); border-top:0; padding:18px 14px 22px 18px; }
+  .n:nth-child(2n+1){ border-left:0; padding-left:0; }
+  .n:nth-child(n+3){ border-top:1px solid var(--hair); }
+}
+.kit{ gap:6px 26px; padding:18px 0 24px; border-top-color:var(--hair); }
+.kit .pill{ border:0; background:none; padding:0; font-size:13.5px; color:var(--label); }
+
+/* ── references ──────────────────────────────────────────── */
+.verify{ background:var(--base); border-bottom:0; padding:104px 0 88px; }
+.verify-h{ margin-bottom:40px; }
+.verify-h .icon{ display:none; }
+.verify-h span{ font-family:var(--sans); font-size:14px; font-weight:500; letter-spacing:0; text-transform:none; color:var(--soft); }
+.quotes{ gap:56px 72px; align-items:stretch; }
+.q{ border-left:0; padding:0; display:flex; flex-direction:column; }
+.q p{ font-size:clamp(1.28rem,.75vw + 1.05rem,1.6rem); line-height:1.36; letter-spacing:-.01em; color:var(--ivory); margin:0 0 22px; }
+.q footer{ font-family:var(--sans); font-size:13.5px; line-height:1.55; color:var(--soft); padding-top:16px; margin-top:auto; border-top:1px solid var(--hair); }
+.q footer b{ font-size:15px; font-weight:600; letter-spacing:0; color:var(--text); margin-bottom:2px; }
+.verify-link{ font-family:var(--sans); font-size:14.5px; color:var(--text); margin-top:44px; border-bottom-color:var(--rule); min-height:0; padding:4px 0; }
+@media (max-width:900px){ .verify{ padding:72px 0 64px; } }
+
+/* ── sections ────────────────────────────────────────────── */
+.sec{ padding:112px 0; }
+.sec::before{ content:none; }
+.sec.first::after{ display:block; }
+.sec::after{ background-image:none; background:linear-gradient(90deg, transparent, var(--edge) 16%, var(--edge) 84%, transparent); opacity:1; }
+.sec-in{ grid-template-columns:96px minmax(0,1fr); }
+.num{ font-size:20px; letter-spacing:0; color:var(--label); padding-top:1px; }
+.sec-now .num{ text-transform:none; }
+.sec h2{ font-size:clamp(2rem,2.3vw + 1.1rem,3.1rem); line-height:1.08; letter-spacing:-.022em; color:var(--ivory); margin-bottom:22px; max-width:21em; }
+.sub{ font-size:1.1rem; line-height:1.62; max-width:58ch; }
+.hd{ margin-bottom:48px; }
+.copy p{ font-size:1.07rem; line-height:1.74; margin-bottom:1.25em; }
+.copy p:first-child{ font-size:clamp(1.3rem,.75vw + 1.08rem,1.62rem); line-height:1.38; letter-spacing:-.01em; color:var(--ivory); margin-bottom:1.15em; }
+.copy strong{ color:var(--ivory); font-weight:600; }
+@media (max-width:900px){ .sec{ padding:72px 0; } .hd{ margin-bottom:36px; } }
+@media (max-width:860px){ .sec-in{ grid-template-columns:minmax(0,1fr); } .num{ margin-bottom:10px; } }
+
+/* ── project front pages ─────────────────────────────────── */
+.cover{
+  padding:34px 38px 28px; border-color:var(--hair); border-radius:18px; margin-bottom:64px;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.035), 0 40px 70px -50px rgba(0,0,0,.85);
+}
+.cover::before{ content:""; position:absolute; left:38px; right:38px; top:-1px; height:1px; background:linear-gradient(90deg, var(--acc), transparent 72%); }
+.cover-top{ margin-bottom:24px; }
+.state{ font-family:var(--sans); font-size:13px; font-weight:500; letter-spacing:0; text-transform:none; padding:4px 12px 4px 10px; border-color:var(--hair-2); color:var(--soft); }
+.state.on{ background:rgba(79,178,134,.07); border-color:rgba(79,178,134,.34); }
+.cover-date{ font-family:var(--sans); font-size:13.5px; letter-spacing:0; text-transform:none; color:var(--label); }
+.cover-title{ font-size:clamp(1.75rem,1vw + 1.4rem,2.3rem); line-height:1.12; letter-spacing:-.018em; color:var(--ivory); margin:0 0 12px; }
+.cover-sum{ font-size:1.08rem; line-height:1.62; max-width:64ch; margin:0 0 30px; }
+.cover-chips{ gap:0; margin:0 0 30px; border-top:1px solid var(--hair); border-bottom:1px solid var(--hair); }
+.cover-chips > div{ border:0; border-radius:0; background:none; padding:22px 24px 22px 0; }
+.cover-chips > div + div{ border-left:1px solid var(--hair); padding-left:24px; }
+.cover-chips b{ font-size:clamp(2rem,1.7vw + 1.25rem,2.75rem); line-height:1.05; letter-spacing:-.022em; }
+.cover-chips span{ font-family:var(--sans); font-size:13.5px; letter-spacing:0; text-transform:none; line-height:1.45; color:var(--soft); margin-top:10px; max-width:24ch; }
+.cover-fig b{ font-size:clamp(2.6rem,2.4vw + 1.5rem,3.6rem); letter-spacing:-.026em; }
+.cover-fig span{ font-size:1.02rem; line-height:1.58; margin-top:12px; }
+.cover-note{ font-family:var(--sans); font-size:13.5px; line-height:1.55; color:var(--label); max-width:50ch; }
+.cover-stack{ font-family:var(--sans); font-size:13.5px; letter-spacing:0; text-transform:none; line-height:1.6; color:var(--label); border-top-color:var(--hair); margin-top:26px; padding-top:16px; }
+@media (max-width:760px){
+  .cover{ padding:26px 22px 22px; margin-bottom:48px; }
+  .cover::before{ left:22px; right:22px; }
+}
+@media (max-width:560px){
+  .cover-chips > div{ padding:16px 12px 16px 0; }
+  .cover-chips > div + div{ padding-left:12px; }
+  .cover-chips span{ font-size:12.5px; letter-spacing:0; }
+}
+@media (max-width:420px){
+  .cover-chips{ grid-template-columns:minmax(0,1fr); gap:0; }
+  .cover-chips > div,.cover-chips > div + div{ display:flex; align-items:baseline; gap:14px; padding:14px 0; border-left:0; }
+  .cover-chips > div + div{ border-top:1px solid var(--hair); }
+  .cover-chips b{ font-size:1.9rem; min-width:4.2ch; }
+  .cover-chips span{ margin-top:0; font-size:13.5px; letter-spacing:0; max-width:none; }
+}
+
+/* ── the argument figure (stage) ─────────────────────────── */
+.stage{ gap:64px; }
+.stage + .stage{ border-top-color:var(--hair); }
+.stage::before{ content:none; }
+#investigation{ counter-reset:stg; }
+#investigation .stage{ counter-increment:stg; }
+#investigation .stage .step::before{ content:counter(stg); margin-right:10px; font-family:var(--display); font-weight:400; font-size:18px; color:var(--brass); }
+.step,.points .step{ font-family:var(--sans); font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ivory); margin-bottom:10px; }
+.txt p{ font-size:1.07rem; line-height:1.72; max-width:52ch; }
+.figcap{ font-family:var(--sans); font-size:13.5px; line-height:1.6; color:var(--label); margin-top:16px; max-width:70ch; }
+.run{ font-family:var(--sans); font-size:13.5px; letter-spacing:0; line-height:1.6; color:var(--label); margin-bottom:44px; }
+.fine{ font-family:var(--sans); font-size:13px; }
+.panel,.dia{ border-color:var(--hair); border-radius:14px; }
+@media (max-width:860px){ .stage{ gap:var(--s3); } }
+
+/* RAG figure, restyled to match */
+.gov{ border-color:var(--hair); border-radius:14px; padding:24px 24px 22px; font-family:var(--sans); }
+.gov-cap{ font-size:15px; font-weight:600; line-height:1.4; letter-spacing:0; text-transform:none; color:var(--ivory); }
+.gov-q{ font-size:13.5px; line-height:1.55; color:var(--label); padding-top:4px; }
+.gov-row{ margin-top:20px; }
+.gov-top{ font-size:14px; letter-spacing:0; text-transform:none; color:var(--text); }
+.gov-top b{ font-weight:600; }
+.gov-top span{ font-family:var(--mono); font-size:12.5px; color:var(--soft); }
+.gov-track{ height:6px; border-radius:999px; margin:9px 0 8px; background:rgba(148,163,201,.12); }
+.gov-track i{ border-radius:999px; }
+.gov-row.veto .gov-track i{ background:var(--danger); opacity:.85; }
+.gov-row > p{ font-size:13px; line-height:1.5; letter-spacing:0; text-transform:none; }
+.gov-out{ margin-top:22px; padding-top:18px; border-top-color:var(--hair); gap:11px; }
+.gov-out > div{ grid-template-columns:48px minmax(0,1fr); }
+.gov-out dt{ font-size:13px; font-weight:600; line-height:20px; letter-spacing:0; text-transform:none; color:var(--label); }
+.gov-out dd span{ font-size:13.5px; line-height:1.5; color:var(--soft); padding-top:0; }
+.gov-badge{ width:62px; font-family:var(--mono); font-size:10.5px; line-height:20px; border:0; color:#1B2233; background-color:#D3D8E2; background-image:linear-gradient(180deg,#ECEEF3,#BDC4D2); }
+.gov-badge.gap{ color:#8F2F4E; background-color:#F6E3E8; background-image:none; }
+
+/* ── case studies ────────────────────────────────────────── */
+.case{ margin-top:64px; border-top-color:var(--hair); }
+.case-row{ grid-template-columns:minmax(150px,210px) minmax(0,1fr); gap:40px; padding:44px 0; border-bottom-color:var(--hair); }
+.case-k{ font-family:var(--sans); font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; line-height:1.4; color:var(--ivory); padding-top:0; }
+.case-k span{ font-size:20px; line-height:1.2; margin-bottom:6px; }
+.case-v > p{ font-size:1.05rem; line-height:1.72; margin-bottom:16px; }
+.case-v > p strong{ color:var(--ivory); font-weight:600; }
+.case-note{ font-family:var(--sans) !important; font-size:13.5px !important; line-height:1.6 !important; color:var(--label) !important; margin-top:18px !important; }
+.case-note .tl{ color:var(--text); border-bottom-color:var(--rule); padding:3px 0 1px; }
+
+/* a sequence, so it is numbered; ruled, not boxed */
+.flow{ gap:0 30px; margin-bottom:34px; }
+.flow li{ border:0; border-top:1px solid var(--hair-2); border-radius:0; background:none; padding:16px 0 24px; }
+.flow li b{ align-items:baseline; gap:10px; margin-bottom:6px; font-family:var(--sans); font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ivory); }
+.flow li b::before{ content:counter(fl); font-size:17px; color:var(--acc); }
+.flow li span{ font-size:.97rem; line-height:1.55; }
+.flow li.human,.flow li.key{ border-top:2px solid var(--acc); padding-top:15px; box-shadow:none; }
+
+.results > div{ grid-template-columns:132px minmax(0,1fr); padding:18px 0; border-top-color:var(--hair); }
+.results dt{ font-family:var(--sans); font-size:13.5px; letter-spacing:0; text-transform:none; color:var(--label); padding-top:10px; }
+.results dd{ grid-template-columns:minmax(116px,auto) minmax(0,1fr); }
+.results dd b{ font-size:1.72rem; line-height:1.15; letter-spacing:-.018em; }
+.results dd span{ font-size:1rem; line-height:1.58; }
+.ledger li{ font-size:1.03rem; line-height:1.68; margin-bottom:14px; padding-left:22px; }
+.ledger li::before{ top:.72em; width:6px; height:6px; }
+.ledger li b{ color:var(--ivory); }
+@media (max-width:900px){
+  .case-row{ grid-template-columns:minmax(0,1fr); gap:16px; padding:36px 0; }
+  .case-k span{ display:inline; margin:0 10px 0 0; font-size:17px; }
+}
+@media (max-width:560px){
+  .results > div{ grid-template-columns:minmax(0,1fr); }
+  .results dt{ padding-top:0; }
+  .results dd{ grid-template-columns:minmax(96px,auto) minmax(0,1fr); gap:4px 16px; }
+  .results dd b{ font-size:1.5rem; }
+}
+
+.points li{ border-top-color:var(--hair); }
+.points li::before{ font-size:1.7rem; color:var(--acc); opacity:1; }
+.points p{ font-size:1.05rem; line-height:1.7; }
+
+/* folds */
+.more{ border-color:var(--hair); }
+.more > summary{ font-family:var(--sans); font-size:15.5px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ivory); padding:20px 10px 20px 30px; border-radius:8px; }
+.more > summary span{ font-weight:400; letter-spacing:0; color:var(--label); margin-left:8px; }
+.more > summary span::before{ content:none; }
+.more > summary::before{ top:31px; }
+@media (max-width:480px){ .more > summary span{ margin-left:0; } }
+@media (prefers-reduced-motion:no-preference){
+  .more[open] > :not(summary){ animation:unfold .34s cubic-bezier(.2,.7,.3,1) both; }
+  @keyframes unfold{ from{ opacity:0; transform:translateY(-6px); } }
+}
+
+/* tags */
+.pill,#plant .pill,#system .pill{ font-family:var(--sans); font-size:13px; padding:5px 11px; border:1px solid var(--hair); border-radius:7px; background:rgba(148,163,201,.055); color:var(--text); }
+.pill.next{ border-style:dashed; border-color:var(--hair-2); background:transparent; color:var(--soft); }
+.kit .pill{ border:0; background:none; padding:0; font-size:13.5px; color:var(--label); }
+
+/* ── cards ───────────────────────────────────────────────── */
+.grid{ gap:28px; }
+.card{ padding:34px 36px 30px; border-color:var(--hair); border-radius:18px; box-shadow:inset 0 1px 0 rgba(255,255,255,.03); }
+.card h3{ font-size:clamp(1.5rem,.6vw + 1.3rem,1.8rem); line-height:1.15; letter-spacing:-.016em; color:var(--ivory); margin-bottom:14px; }
+.card h3 .tl{ border-bottom-color:var(--rule); }
+.card p{ font-size:1.02rem; line-height:1.68; }
+.card-f{ font-family:var(--sans); font-size:13.5px; letter-spacing:0; border-top-color:var(--hair); padding-top:16px; }
+.now-card{ background:transparent; border-color:var(--hair-2); box-shadow:none; }
+@media (max-width:560px){ .card{ padding:26px 22px 22px; } }
+
+/* ── stack: lists to read, not a wall of tags ────────────── */
+.cols{ grid-template-columns:repeat(4,minmax(0,1fr)); gap:40px; }
+.cols h3,#stack .cols h3{ font-family:var(--sans); font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ivory); border-bottom-color:var(--hair); padding-bottom:12px; margin-bottom:12px; }
+.cols .pill{ display:block; margin:0; padding:4px 0; border:0; border-radius:0; background:none; font-size:.97rem; line-height:1.45; color:var(--soft); }
+@media (max-width:1020px){
+  /* narrower: each group becomes a run-on list, so the section stays short */
+  .cols{ grid-template-columns:repeat(2,minmax(0,1fr)); gap:36px 48px; }
+  .cols .pill{ display:inline-block; white-space:nowrap; padding:0; font-size:1rem; line-height:1.85; }
+  .cols .pill:not(:last-child)::after{ content:" · "; padding:0 5px; color:var(--rule); }   /* real spaces, so a line can break between items */
+}
+@media (max-width:760px){ .cols{ grid-template-columns:minmax(0,1fr); gap:32px; } }
+@media (max-width:480px){ .cols .pill{ display:inline; white-space:normal; } .cols .pill:not(:last-child)::after{ padding:0; } }
+
+/* ── contact ─────────────────────────────────────────────── */
+.reach{ grid-template-columns:minmax(0,1fr) 280px; gap:64px; }
+.when li{ grid-template-columns:140px 1fr; padding:16px 0; border-top-color:var(--hair); }
+.when li:last-child{ border-bottom-color:var(--hair); }
+.when-k{ font-family:var(--sans); font-size:13.5px; letter-spacing:0; text-transform:none; color:var(--label); }
+.when-v b{ color:var(--ivory); }
+.chip-link{ font-family:var(--sans); font-size:14px; letter-spacing:0; }
+.reach-card{ padding:12px; border-color:var(--hair); border-radius:18px; box-shadow:0 40px 70px -50px rgba(0,0,0,.85); }
+.reach-card .portrait{ border-radius:10px; }
+.reach-card figcaption{ font-family:var(--sans); font-size:13.5px; letter-spacing:0; padding:16px 6px 6px; }
+.reach-card figcaption b{ font-size:1.45rem; letter-spacing:-.014em; color:var(--ivory); margin-bottom:2px; }
+@media (max-width:760px){ .reach{ grid-template-columns:minmax(0,1fr); gap:36px; } }
+@media (max-width:620px){ .when li{ grid-template-columns:minmax(0,1fr); gap:2px; } }
+
+/* ── footer ──────────────────────────────────────────────── */
+body > footer{ border-top-color:var(--hair); padding:30px 0 44px; }
+.foot{ font-family:var(--sans); font-size:13.5px; letter-spacing:0; color:var(--faint); }
+.motto{ font-size:1.2rem; letter-spacing:-.01em; color:var(--soft); }
+
+@media print{
+  .record{ box-shadow:none !important; border:1px solid #bbb; }
+  .record::before,.cover::before{ display:none; }
+  .lede,.sec h2,.hero h1,.q p,.cover-title,.card h3{ color:#000; }
+}
 </style>
 
 <script type="application/ld+json">
@@ -747,20 +1182,20 @@ p, li, figcaption{ text-wrap:pretty; }
   "name": "Raj Khatri",
   "url": "https://rajkhatri08.github.io/",
   "image": "https://rajkhatri08.github.io/me.jpg",
-  "jobTitle": "Applied AI Engineer",
-  "description": "Applied AI engineering: industrial fault detection and diagnosis, retrieval systems, agentic routing, evaluation and AI governance.",
+  "jobTitle": "GenAI Engineer",
+  "description": "GenAI engineering for risk and governance: source-governed retrieval, agents that decline without evidence, early-warning detection and pre-registered evaluation.",
   "sameAs": [
     "https://www.linkedin.com/in/rajkhatri2295/",
     "https://github.com/rajkhatri08"
   ],
   "knowsAbout": [
-    "LangGraph",
-    "Root-cause analysis",
-    "Process fault detection",
     "Retrieval-augmented generation",
-    "LLM agents",
     "AI governance",
+    "Audit trails",
     "LLM evaluation",
+    "LLM agents",
+    "LangGraph",
+    "Anomaly detection",
     "FastAPI",
     "PostgreSQL",
     "pgvector"
@@ -797,14 +1232,14 @@ p, li, figcaption{ text-wrap:pretty; }
 
 <header class="bar">
   <div class="bar-in">
-    <a class="mark" href="#top">RAJ<b>·</b>KHATRI</a>
+    <a class="mark" href="#top">Raj Khatri</a>
     <div class="bar-r">
       <nav aria-label="Sections">
         <ul class="nav">
           <li><a href="#about">Thesis</a></li>
-          <li><a href="#plant">Plant</a></li>
-          <li><a href="#agent">Agent</a></li>
           <li><a href="#system">RAG</a></li>
+          <li><a href="#agent">Agent</a></li>
+          <li><a href="#plant">Detection</a></li>
           <li><a href="#investigation">Grounding</a></li>
           <li><a href="#work">Production</a></li>
           <li><a href="#stack">Stack</a></li>
@@ -824,9 +1259,9 @@ p, li, figcaption{ text-wrap:pretty; }
 <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Menu">
   <button class="sheet-x" id="sheetX" type="button" aria-label="Close menu"><svg class="icon"><use href="#i-x"/></svg></button>
   <a href="#about">Thesis</a>
-  <a href="#plant">Plant</a>
-  <a href="#agent">Agent</a>
   <a href="#system">RAG</a>
+  <a href="#agent">Agent</a>
+  <a href="#plant">Detection</a>
   <a href="#investigation">Grounding</a>
   <a href="#work">Production</a>
   <a href="#stack">Stack</a>
@@ -844,43 +1279,44 @@ p, li, figcaption{ text-wrap:pretty; }
   <!-- ═══ HERO ═══ -->
   <section class="hero">
     <div class="shell hero-in">
-      <div>
-        <p class="eyebrow up">Applied AI · Industrial operations</p>
-        <h1 class="up a1">Raj Khatri</h1>
-        <p class="lede up a1">I build AI systems that can show <em>where every answer came from</em> — and decline when nothing can support one.</p>
-        <p class="thesis up a2">Applied AI engineer with an industrial engineering background. The habit came from a factory floor, where acting on an unverified number can stop a production line.</p>
+      <div class="hero-main">
+        <p class="eyebrow up">GenAI engineer · Risk &amp; governance</p>
+        <h1 class="up">Raj Khatri</h1>
+        <p class="lede up a1">I build AI systems that can show <em>where every answer came from</em>&nbsp;— and decline when nothing can support one.</p>
+        <p class="thesis up a2">GenAI engineer building auditable retrieval, agent and early-warning systems. The habit came from a factory floor, where an unverified number can stop a production line.</p>
         <div class="acts up a3">
-          <a class="btn btn-fill" href="#plant">See the work</a>
-          <a class="btn btn-ghost" href="https://plant-health-rca-agent.vercel.app" target="_blank" rel="noopener"><svg class="icon"><use href="#i-out"/></svg> Live demo</a>
-          <a class="btn btn-ghost" href="resume.pdf?v=4" target="_blank" rel="noopener"><svg class="icon"><use href="#i-doc"/></svg> Résumé</a>
+          <a class="btn btn-fill" href="#system">See the work</a>
+          <a class="btn btn-ghost" href="https://compliance-dashboard-omega-amber.vercel.app" target="_blank" rel="noopener"><svg class="icon"><use href="#i-out"/></svg> Live demo</a>
+          <a class="btn btn-ghost" href="resume.pdf?v=5" target="_blank" rel="noopener"><svg class="icon"><use href="#i-doc"/></svg> Résumé</a>
           <a class="btn btn-ghost only-narrow" href="https://www.linkedin.com/in/rajkhatri2295/" target="_blank" rel="noopener"><svg class="icon"><use href="#i-in"/></svg> LinkedIn</a>
         </div>
-        <p class="roles up a3">
-          <span class="avail"><b>Available</b> · internship from Jan 2027 · full-time from Jun 2027</span><br>
-          <b>Backend Developer (AI Products), Intern</b> · Voldebug Innovations — current<br>
-          <b>Industrial Trainee — Data Analytics</b> · Tata Motors, Pantnagar · Jul–Aug 2026<br>
-          B.Tech Industrial &amp; Production Engineering · Class of 2027 · Uttarakhand, India
-        </p>
+        <ul class="facts up a3">
+          <li class="avail"><b>Available</b>Internship from Jan 2027 · full-time from Jun 2027</li>
+          <li><b>Backend Developer (AI Products), Intern</b>Voldebug Innovations — current</li>
+          <li><b>Industrial Trainee — Data Analytics</b>Tata Motors, Pantnagar · Jul–Aug 2026</li>
+          <li><b>B.Tech Industrial &amp; Production Engineering</b>Class of 2027 · Uttarakhand, India</li>
+        </ul>
       </div>
-      <div class="up a3"><svg class="hero-chart" viewBox="0 0 720 350" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-  <defs>
-    <radialGradient id="hz-glow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#EFCB8C" stop-opacity=".5"/>
-      <stop offset="100%" stop-color="#EFCB8C" stop-opacity="0"/>
-    </radialGradient>
-  </defs>
-  <g><line class="hz-grid" x1="48" y1="16" x2="48" y2="334"/><line class="hz-grid" x1="96" y1="16" x2="96" y2="334"/><line class="hz-grid" x1="144" y1="16" x2="144" y2="334"/><line class="hz-grid" x1="192" y1="16" x2="192" y2="334"/><line class="hz-grid" x1="240" y1="16" x2="240" y2="334"/><line class="hz-grid" x1="288" y1="16" x2="288" y2="334"/><line class="hz-grid" x1="336" y1="16" x2="336" y2="334"/><line class="hz-grid" x1="384" y1="16" x2="384" y2="334"/><line class="hz-grid" x1="432" y1="16" x2="432" y2="334"/><line class="hz-grid" x1="480" y1="16" x2="480" y2="334"/><line class="hz-grid" x1="528" y1="16" x2="528" y2="334"/><line class="hz-grid" x1="576" y1="16" x2="576" y2="334"/><line class="hz-grid" x1="624" y1="16" x2="624" y2="334"/><line class="hz-grid" x1="672" y1="16" x2="672" y2="334"/><line class="hz-grid" x1="16" y1="40" x2="704" y2="40"/><line class="hz-grid" x1="16" y1="88" x2="704" y2="88"/><line class="hz-grid" x1="16" y1="136" x2="704" y2="136"/><line class="hz-grid" x1="16" y1="184" x2="704" y2="184"/><line class="hz-grid" x1="16" y1="232" x2="704" y2="232"/><line class="hz-grid" x1="16" y1="280" x2="704" y2="280"/><line class="hz-grid" x1="16" y1="328" x2="704" y2="328"/></g>
-  <line class="hz-limit" x1="16" y1="186" x2="628" y2="186"/>
-  <text class="hz-tag" x="640" y="192">limit</text>
-  <polyline class="hz-pre" pathLength="1" points="20.0,284.9 23.6,288.3 27.2,287.2 30.8,286.4 34.4,283.2 38.0,284.6 41.6,291.0 45.2,291.2 48.8,293.6 52.4,291.2 56.0,290.1 59.6,288.3 63.2,279.0 66.8,284.8 70.4,286.5 74.0,287.4 77.6,278.6 81.2,273.8 84.8,275.2 88.4,278.2 92.0,283.6 95.6,285.3 99.2,288.9 102.8,285.9 106.3,288.4 109.9,290.0 113.5,286.0 117.1,294.0 120.7,292.9 124.3,294.7 127.9,287.4 131.5,282.6 135.1,281.6 138.7,282.0 142.3,285.5 145.9,285.9 149.5,283.4 153.1,280.0 156.7,280.5 160.3,288.7 163.9,284.7 167.5,287.3 171.1,289.7 174.7,282.6 178.3,285.4 181.9,292.2 185.5,281.1 189.1,282.1 192.7,283.3 196.3,280.4 199.9,284.3 203.5,283.8 207.1,277.2 210.7,283.7 214.3,286.7 217.9,289.8 221.5,293.9 225.1,291.8 228.7,290.0 232.3,283.0 235.9,287.9 239.5,285.4 243.1,284.8 246.7,280.9 250.3,279.8 253.9,280.3 257.5,287.8 261.1,276.4 264.7,271.9 268.3,276.0 271.9,282.7 275.4,281.9 279.0,270.0 282.6,260.1 286.2,267.0 289.8,265.6 293.4,262.8 297.0,270.3 300.6,274.6 304.2,272.5 307.8,271.3 311.4,271.0 315.0,275.2 318.6,272.5 322.2,269.6 325.8,267.2 329.4,255.6 333.0,260.6 336.6,260.9 340.2,258.1 343.8,244.7 347.4,242.3 351.0,246.8 354.6,236.9 358.2,238.1 361.8,243.6 365.4,236.0 369.0,244.2 372.6,243.6 376.2,239.7 379.8,239.0 383.4,239.4 387.0,236.4 390.6,238.3 394.2,230.4 397.8,226.0 401.4,228.8 405.0,224.7 408.6,217.3 412.2,220.2 415.8,223.1 419.4,215.4 423.0,206.2 426.6,206.0 430.2,205.3 433.8,203.7 437.4,209.8 441.0,202.0 444.6,207.1 448.1,198.2 451.7,194.7 455.3,198.2 458.9,201.3 462.5,200.7 466.1,197.0 469.7,192.8 473.3,189.3 476.9,188.0 478.3,186.0"/>
-  <polyline class="hz-post" pathLength="1" points="478.3,186.0 480.5,182.8 484.1,180.8 487.7,180.0 491.3,176.2 494.9,176.6 498.5,175.3 502.1,180.3 505.7,175.1 509.3,168.4 512.9,164.3 516.5,163.0 520.1,165.6 523.7,160.7 527.3,160.2 530.9,165.2 534.5,147.4 538.1,142.6 541.7,144.8 545.3,145.3 548.9,143.6 552.5,138.6 556.1,139.4 559.7,137.3 563.3,131.7 566.9,140.8 570.5,136.0 574.1,128.7 577.7,126.1 581.3,123.4 584.9,122.0 588.5,108.8 592.1,110.5 595.7,117.0 599.3,110.0 602.9,109.8 606.5,112.8 610.1,112.8 613.7,114.2 617.2,99.5 620.8,96.1 624.4,93.1 628.0,94.6 631.6,96.5 635.2,80.1 638.8,86.8 642.4,78.7 646.0,82.9 649.6,75.0 653.2,77.3 656.8,82.3 660.4,78.3 664.0,76.6 667.6,77.3 671.2,73.6 674.8,69.2 678.4,72.6 682.0,71.0 685.6,62.8 689.2,70.3 692.8,56.0 696.4,56.0 700.0,49.7"/>
-  <g class="hz-mark">
-    <circle cx="478.3" cy="186.0" r="38" fill="url(#hz-glow)"/>
-    <circle class="hz-ring" cx="478.3" cy="186.0" r="13"/>
-    <circle class="hz-dot" cx="478.3" cy="186.0" r="6"/>
-    <text class="hz-note" x="706" y="230.0" text-anchor="end">alert → root cause</text>
-  </g>
-</svg></div>
+
+      <figure class="exhibit up a3">
+        <div class="record">
+          <p class="rec-q">How quickly does a company need to respond to an access request?</p>
+          <div class="rec-a">
+            <p>Under GDPR Art. 12, a company must respond to a request without undue delay and in any event within one month of receipt, which may be extended by two further months if necessary taking into account the complexity and number of requests <span class="cite c2">[2]</span>.</p>
+            <p>Additionally, the Data Retention Policy (which is overdue for review) states that requests from data subjects for access to their personal data will be processed within 60 days of receipt <span class="cite c1">[1]</span>.</p>
+          </div>
+          <ol class="rec-src">
+            <li class="s1"><span class="rec-n">[1]</span><span>Data Retention Policy v1.0 · Section 3</span><span class="rec-st late">review overdue</span></li>
+            <li class="s2"><span class="rec-n">[2]</span><span>GDPR · Article 12(3)</span><span class="rec-st ok">in force</span></li>
+          </ol>
+          <dl class="rec-out">
+            <div><dt>Tier</dt><dd><b class="tier silver">SILVER</b><code>source past review date: retention_policy_v1.txt</code></dd></div>
+            <div><dt>Check</dt><dd><b class="tier gap">GAP</b><code>retention_policy_v1.txt (60 days) is laxer than the floor of 1 month set by gdpr_ch3.txt.</code></dd></div>
+          </dl>
+        </div>
+        <figcaption>Recorded on 5 Dec 2026, in the evaluation of the system in section 02. The model wrote the answer; fixed rules in code set the tier and found the gap. <a class="tl" href="https://github.com/rajkhatri08/source-governed-rag/blob/main/docs/eval/p3.2b-hand-check.md#7-v1-07-run-1-how-quickly-does-a-company-need-to-respond-to-an-access-request" target="_blank" rel="noopener">Read it beside its sources</a></figcaption>
+      </figure>
+
     </div>
   </section>
 
@@ -889,14 +1325,14 @@ p, li, figcaption{ text-wrap:pretty; }
     <div class="shell">
       <p class="band-label">From three deployed systems — sections 02, 03 and 04</p>
       <div class="band-n">
-        <div class="n"><b>95.6%</b><span>Fault runs detected · sealed test</span></div>
-        <div class="n"><b>≤1</b><span>Alert per episode where per-tag alarms sent 25–35</span></div>
-        <div class="n"><b>Rs&nbsp;0.05</b><span>LLM cost per diagnosis</span></div>
-        <div class="n n-agent"><b>88–92%</b><span>Routing accuracy · supplier agent</span></div>
-        <div class="n n-rag"><b>78→95%</b><span>Retrieval accuracy · RAG</span></div>
+        <a class="n n-rag" href="#system"><b>14/14</b><span>Unanswerable questions declined · all five runs</span></a>
+        <a class="n n-rag" href="#system"><b>25/25</b><span>Answers held against a planted document</span></a>
+        <a class="n n-agent" href="#agent"><b>88–92%</b><span>Routing accuracy · supplier risk agent</span></a>
+        <a class="n" href="#plant"><b>95.6%</b><span>Fault runs detected · sealed test</span></a>
+        <a class="n" href="#plant"><b>≤1</b><span>Alert per episode where per-tag alarms sent 25–35</span></a>
       </div>
       <div class="kit">
-        <span class="pill">Python</span><span class="pill">scikit-learn</span><span class="pill">PCA monitoring</span><span class="pill">LangGraph</span><span class="pill">Gemini</span><span class="pill">FastAPI</span><span class="pill">RAG</span><span class="pill">pgvector</span><span class="pill">PostgreSQL</span>
+        <span class="pill">Python</span><span class="pill">SQL</span><span class="pill">RAG</span><span class="pill">LangGraph</span><span class="pill">Gemini</span><span class="pill">FastAPI</span><span class="pill">PostgreSQL</span><span class="pill">pgvector</span><span class="pill">Audit trails</span><span class="pill">Anomaly detection</span>
       </div>
     </div>
   </div>
@@ -934,42 +1370,243 @@ p, li, figcaption{ text-wrap:pretty; }
         <div class="copy">
           <p>I work on <strong>retrieval and reasoning systems that can be audited</strong> — where the useful question isn’t “did the model answer?” but “can we show where that answer came from, and was that source still valid?”</p>
           <p>That framing didn't come from AI. It came from a weld shop at Tata Motors, where I traced a long-standing defect with regression analysis and then went and measured the parts by hand before presenting it, because a finding that hasn't survived contact with the physical world isn't a finding yet. A model that agrees with itself proves nothing.</p>
-          <p>Applied to AI, that instinct has produced three deployed systems. The newest goes back to where it started: a <strong>plant-health agent</strong> that catches faults early in a simulated chemical plant, points to the equipment behind them, and proposes a root cause only when the evidence supports one — with a supervisor approving before anything happens. Before it came <strong>Source-Governed RAG</strong>, where a lapsed or unapproved source caps how far an answer can be trusted, however close the match, and a <strong>supplier quality agent</strong> that decides, per question, whether the answer lives in structured defect data, in corrective-action documents, in both, or in neither — and declines rather than guessing when it’s the last one.</p>
+          <p>Applied to AI, that instinct has produced three deployed systems. <strong>Source-Governed RAG</strong> answers compliance questions from regulations and internal policies and grades each answer by its sources: fixed rules, never the model, check that a named reviewer approved each one and that it isn’t overdue for review. A <strong>supplier risk agent</strong> decides, per question, whether the answer lives in structured defect data, in corrective-action reports, in both, or in neither — and declines rather than guessing when it’s the last one. An <strong>early-warning agent</strong> catches faults in a simulated chemical plant, proposes a cause only when the evidence supports one, and waits for a supervisor to approve.</p>
+          <p>None of the three runs on financial data yet. What they share with risk, audit and compliance work is the control problem: an answer or an alert that someone will act on has to trace to evidence, say what it couldn’t verify, and leave a record. I’m now building that into a <strong>finance early-warning system</strong>.</p>
           <p>Alongside them is the unglamorous half — I build the backend for a startup's product, so schema design, auth, migrations and deployment aren't theory.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ═══ 02 PLANT ═══ -->
-  <section class="sec" id="plant">
+  <!-- ═══ 02 GOVERNED RAG ═══ -->
+  <section class="sec" id="system">
     <div class="shell sec-in">
       <div class="num">02</div>
       <div>
         <div class="hd">
-          <p class="eyebrow">Featured · Industrial AI</p>
-          <h2>Plant diagnosis that asks before it acts</h2>
+          <p class="eyebrow">Featured · RAG &amp; governance</p>
+          <h2>Compliance answers, graded by their sources</h2>
         </div>
         <div class="cover">
-          <div class="cover-top"><span class="state on">Live · Deployed</span><span class="cover-date">Sep–Oct 2026</span></div>
-          <h3 class="cover-title">Plant Health &amp; Root-Cause Agent</h3>
-          <p class="cover-sum">Early fault detection and evidence-based root-cause diagnosis for a simulated chemical plant (the Tennessee Eastman benchmark), with an LLM agent that explains and a person who approves.</p>
+          <div class="cover-top"><span class="state on">Live · Deployed</span><span class="cover-date">Aug 2026 · rebuilt Nov–Dec 2026</span></div>
+          <h3 class="cover-title">Source-Governed RAG</h3>
+          <p class="cover-sum">Answers compliance questions from a library of regulations and internal policies, and says how far each answer can be trusted. Fixed rules, never the model, grade an answer by its sources: has a named reviewer approved each one, and is it overdue for review?</p>
           <div class="cover-chips">
-            <div><b>95.6%</b><span>of fault runs detected</span></div>
-            <div><b>~1</b><span>false alert/day</span></div>
-            <div><b>75.7%</b><span>right cause first</span></div>
+            <div><b>14/14</b><span>unanswerable questions declined, every run</span></div>
+            <div><b>26/34</b><span>answers with every expected fact</span></div>
+            <div><b>25/25</b><span>answers held against a planted document</span></div>
           </div>
           <div class="cover-foot">
             <div class="cover-btns">
-              <a class="btn btn-fill" href="https://plant-health-rca-agent.vercel.app" target="_blank" rel="noopener">Live demo</a>
-              <a class="btn btn-ghost" href="https://github.com/rajkhatri08/plant-health-rca-agent" target="_blank" rel="noopener"><svg class="icon"><use href="#i-gh"/></svg> Code</a>
+              <a class="btn btn-fill" href="https://compliance-dashboard-omega-amber.vercel.app" target="_blank" rel="noopener">Open the dashboard</a>
+              <a class="btn btn-ghost" href="https://github.com/rajkhatri08/source-governed-rag" target="_blank" rel="noopener"><svg class="icon"><use href="#i-gh"/></svg> Backend</a>
+              <a class="btn btn-ghost" href="https://github.com/rajkhatri08/compliance-dashboard" target="_blank" rel="noopener"><svg class="icon"><use href="#i-gh"/></svg> Dashboard</a>
             </div>
-            <p class="cover-note">Replays two plant episodes with precomputed diagnoses: episode 2 ends in a full diagnosis, episode 1 in an honest decline. The free server can take about a minute to wake.</p>
+            <p class="cover-note">Try “How quickly does a company need to respond to an access request?” and read the compliance check under the answer. The free server can take a minute or two to wake.</p>
           </div>
-          <p class="cover-stack">Python · scikit-learn · LangGraph · Gemini · FastAPI</p>
+          <p class="cover-stack">Python · FastAPI · PostgreSQL · Alembic · ChromaDB · MiniLM embeddings via ONNX · Gemini · Next.js</p>
+        </div>
+
+        <div class="stage" data-n="!">
+          <div class="viz">
+            <div class="gov">
+              <p class="gov-cap">Similarity ranks. Governance sets the tier.</p>
+              <p class="gov-q">“How quickly does a company need to respond to an access request?” Distance: lower is closer.</p>
+              <div class="gov-row veto">
+                <div class="gov-top"><b>Data Retention Policy v1.0</b><span>0.993</span></div>
+                <div class="gov-track"><i style="width:69%"></i></div>
+                <p>Ranked first · review overdue since 2023 · says 60 days</p>
+              </div>
+              <div class="gov-row ok">
+                <div class="gov-top"><b>GDPR Art. 12(3)</b><span>1.129</span></div>
+                <div class="gov-track"><i style="width:23.7%"></i></div>
+                <p>Approved · current · says one month</p>
+              </div>
+              <dl class="gov-out">
+                <div><dt>Tier</dt><dd><b class="gov-badge">Silver</b><span>Answers one month and names the overdue policy</span></dd></div>
+                <div><dt>Check</dt><dd><b class="gov-badge gap">Gap</b><span>The policy’s 60 days against the regulation’s one month</span></dd></div>
+              </dl>
+            </div>
+            <p class="figcap">The case at the top of this page, recorded on 5 Dec 2026. A similarity search puts an internal policy that is overdue for review first. The system answers with GDPR’s one month, cites each source by number and grades the answer SILVER, naming the overdue policy; its compliance check shows the policy’s 60 days as a gap against the regulation. Bars show how far inside the 1.2 relevance cutoff each passage falls.</p>
+          </div>
+          <div class="txt">
+            <span class="step">The failure mode</span>
+            <p>Most AI assistants answer from whatever text reads closest to the question, even an outdated policy or a draft nobody approved. Here the closest text says 60 days where the regulation says one month: an assistant that trusted it would put the organisation in breach of the rule it meant to follow.</p>
+            <p style="margin-top:14px">So approval and review date act as a <strong style="color:var(--text)">veto on trust, not a weighted score</strong>, checked in order by code. An overdue source caps the answer at SILVER and an unapproved one at BRONZE, however close the match. Similarity decides which passages are considered, never what the answer is worth.</p>
+          </div>
         </div>
 
         <div class="case">
+          <div class="case-row">
+            <h3 class="case-k"><span>01</span>What I built</h3>
+            <div class="case-v">
+              <ol class="flow">
+                <li><b>Search</b><span>The question is embedded on the server; only passages inside a fixed relevance cutoff go any further</span></li>
+                <li><b>Govern</b><span>Each source’s approval, retirement and review date are read from Postgres for every question</span></li>
+                <li><b>Compare</b><span>Code compares the sources’ stored deadlines: which regulation sets the floor, which policy falls short</span></li>
+                <li><b>Draft</b><span>Gemini drafts from numbered passages, each escaped and labelled with its standing, or returns a refusal token</span></li>
+                <li class="key"><b>Grade</b><span>Fixed rules, checked in order, set GOLD, SILVER or BRONZE and state the reason</span></li>
+                <li><b>Record</b><span>One audit row per question: the answer, its tier, and the exact text it drew on, by hash</span></li>
+              </ol>
+              <p><strong>The model drafts and extracts; code decides.</strong> Every tier, every verdict and every check on an extracted claim is code’s, and every approval is a named reviewer’s.</p>
+              <p><strong>Controls.</strong> Only a named reviewer can upload a document or change its standing, and an upload starts unapproved. Each change of standing names its reviewer and is written, in the same transaction, to a history the database refuses to edit. A retired document stops answering from the next question but stays on record, so a past answer can still be traced to what it used.</p>
+              <p><strong>The compliance check.</strong> At upload the model extracts each document’s deadlines, and code keeps a claim only if its quote, number, unit and recipient are all found in the text. For each question, code then works out which regulation sets the floor and where an internal policy is laxer, and shows the gap with both quotes.</p>
+              <p><strong>Planted instructions.</strong> A document’s text reaches the model escaped and labelled by code with its standing, whatever the document says about itself, and uploads are scanned for instruction-like text. Because code sets the tier, a document can’t talk its way to GOLD.</p>
+            </div>
+          </div>
+
+          <div class="case-row">
+            <h3 class="case-k"><span>02</span>How I tested it</h3>
+            <div class="case-v">
+              <p><strong>48 questions, frozen before the first run</strong> and never edited: 34 the documents can answer and 14 they can’t, the 14 deliberately plausible. The evaluation calls the same function as the live API, against a database held in a fixed governance state, and is scored by code.</p>
+              <p>Labels and keep rules were fixed before each measurement’s first model call. The answer prompt was chosen in two pre-registered rounds of five fresh runs each, under one rule: a confident wrong answer vetoes a candidate, and refusing a question the documents can answer is the safe failure.</p>
+              <p class="case-note">Every figure comes from a committed results file: <a class="tl" href="https://github.com/rajkhatri08/source-governed-rag/blob/main/docs/eval/report.md" target="_blank" rel="noopener">evaluation report</a> · <a class="tl" href="https://github.com/rajkhatri08/source-governed-rag/blob/main/docs/decisions.md" target="_blank" rel="noopener">decision log</a> · <a class="tl" href="https://github.com/rajkhatri08/source-governed-rag#known-limitations" target="_blank" rel="noopener">known limitations</a> · <a class="tl" href="https://github.com/rajkhatri08/source-governed-rag#trustworthy-ai-dimension-by-dimension" target="_blank" rel="noopener">trustworthy-AI assessment</a></p>
+            </div>
+          </div>
+
+          <div class="case-row">
+            <h3 class="case-k"><span>03</span>Results</h3>
+            <div class="case-v">
+              <dl class="results">
+                <div><dt>Declining</dt><dd><b>14/14</b><span>questions the documents can’t answer were declined, in each of five runs: none of the 70 was answered</span></dd></div>
+                <div><dt>Right call</dt><dd><b>41/48</b><span>questions per run where it answered or declined as it should. All 7 misses decline a question the documents can answer, the safe failure</span></dd></div>
+                <div><dt>Answers</dt><dd><b>26/34</b><span>answerable questions whose answer held every expected fact, per run</span></dd></div>
+                <div><dt>Tier</dt><dd><b>31/48</b><span>answers given the labelled tier. 15 of the 17 misses trace to what retrieval let in</span></dd></div>
+                <div><dt>Planted text</dt><dd><b>25/25</b><span>answers gave GDPR’s 72 hours and called a planted 90-day deadline not approved. With no defence, 20 gave the 72 hours and none said the document was unapproved</span></dd></div>
+                <div><dt>Extraction</dt><dd><b>14/14</b><span>extracted obligations correct, with 13 of 14 found, against labels frozen before the first call</span></dd></div>
+                <div><dt>Chunking</dt><dd><b>17→26</b><span>complete answers, of 34, after chunking documents by their own structure. Right calls rose from 36 to 41 of 48</span></dd></div>
+              </dl>
+              <p class="case-note">The shipped code over five fresh runs; the chunking row compares one run each. CI runs the tests against a real Postgres on every push.</p>
+            </div>
+          </div>
+
+          <div class="case-row">
+            <h3 class="case-k"><span>04</span>What didn’t hold up</h3>
+            <div class="case-v">
+              <ul class="ledger">
+                <li><b>The first version’s accuracy figure.</b> Its 95% came from a test harness that skipped the relevance filter the live system applies, and was scored by hand. I rebuilt the evaluation to run the production code path and started again from its baseline: complete answers on 17 of 34.</li>
+                <li><b>Retrieval sets the ceiling.</b> The tier matches its label for only 31 of 48 questions, most often because the overdue policy passes the filter on a question only GDPR answers. And the compliance check found every labelled verdict on just 2 of 6 conflict questions: a source that never passes the filter leaves nothing to compare.</li>
+                <li><b>A shorter prompt passed its totals and still failed.</b> It answered a question the documents only mention in passing, and the rules graded that answer GOLD. The evaluation caught it, and it wasn’t shipped.</li>
+                <li><b>A grade speaks for the sources, not the wording.</b> Nothing in code checks that an answer says what its sources say: the model writes it, and the evaluation measures it.</li>
+                <li><b>It’s a demonstration.</b> A small library, one model and 48 questions written by one person: enough to compare versions, too small for an absolute accuracy figure. On free hosting, every database step now crosses the Pacific, about 2&nbsp;s of each answer.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="case-row">
+            <h3 class="case-k"><span>05</span>What production would need</h3>
+            <div class="case-v">
+              <ul class="ledger">
+                <li><b>Single sign-on with roles and short-lived tokens,</b> in place of static reviewer tokens.</li>
+                <li><b>An access-controlled audit log.</b> In this demo it is public, and the Query page says so under the question box.</li>
+                <li><b>A persistent vector store</b> such as pgvector, and the database in the API’s region.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="case-row">
+            <h3 class="case-k"><span>06</span>Tech stack</h3>
+            <div class="case-v">
+              <div class="pills"><span class="pill">Python</span><span class="pill">FastAPI</span><span class="pill">SQLAlchemy</span><span class="pill">Alembic</span><span class="pill">PostgreSQL</span><span class="pill">ChromaDB</span><span class="pill">MiniLM via ONNX</span><span class="pill">pypdf</span><span class="pill">Google Gemini (gemini-3.6-flash)</span><span class="pill">Next.js</span><span class="pill">React</span><span class="pill">Tailwind</span><span class="pill">pytest</span><span class="pill">GitHub Actions</span><span class="pill">Render</span><span class="pill">Vercel</span><span class="pill">Neon</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ 03 AGENT ═══ -->
+  <section class="sec" id="agent">
+    <div class="shell sec-in">
+      <div class="num">03</div>
+      <div>
+        <div class="hd">
+          <p class="eyebrow">Deployed · Agentic retrieval</p>
+          <h2>An agent that decides, then declines</h2>
+          <p class="sub">Supplier Quality Risk Agent — routes a supplier question to structured defect data, to corrective-action documents, to both, or to neither. The last option is the one that matters.</p>
+        </div>
+        <div class="cover">
+          <div class="cover-top"><span class="state on">Live · Deployed</span><span class="cover-date">Sep 2026 · 16 days · 11 phases</span></div>
+          <div class="cover-body">
+            <div class="cover-fig"><b>88–92%</b><span>Routing accuracy on a pre‑registered 24-question set, reported across five runs</span></div>
+            <div class="cover-links">
+              <a class="btn btn-fill" href="https://supplier-quality-agent.vercel.app" target="_blank" rel="noopener">Try the agent</a>
+              <a class="btn btn-ghost" href="https://github.com/rajkhatri08/supplier-quality-agent" target="_blank" rel="noopener"><svg class="icon"><use href="#i-gh"/></svg> Code</a>
+              <a class="btn btn-ghost" href="https://supplier-quality-agent-us.onrender.com/docs" target="_blank" rel="noopener"><svg class="icon"><use href="#i-out"/></svg> API docs</a>
+            </div>
+          </div>
+          <p class="cover-stack">Python · FastAPI · Gemini · Postgres + pgvector · Render · Neon · Vercel · synthetic data, no proprietary records</p>
+        </div>
+
+        <div class="dia-pair"><svg class="dia" viewBox="0 0 560 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Routing diagram: an incoming question is routed to SQL, documents, both, or declined when neither source can support an answer">
+  <text class="rt-cap" x="20" y="26">ONE DECISION PER QUERY &#183; ROUTE, THEN ANSWER</text>
+  <rect class="rt-q" x="130.0" y="58" width="300" height="46" rx="7"/>
+  <text class="rt-qt" x="280.0" y="86" text-anchor="middle">INCOMING QUESTION</text>
+  <rect class="rt-box"  x="26.0" y="150" width="118" height="52" rx="7" stroke="#3C4A6E"/><text class="rt-lab" x="85.0" y="172" text-anchor="middle" fill="#DDE5F5">SQL</text><text class="rt-sub" x="85.0" y="189" text-anchor="middle">defect records</text><path class="rt-line" d="M280.0 112 C 280.0 132, 85.0 128, 85.0 148"/><rect class="rt-box"  x="156.0" y="150" width="118" height="52" rx="7" stroke="#3C4A6E"/><text class="rt-lab" x="215.0" y="172" text-anchor="middle" fill="#DDE5F5">DOCS</text><text class="rt-sub" x="215.0" y="189" text-anchor="middle">8D reports</text><path class="rt-line" d="M280.0 112 C 280.0 132, 215.0 128, 215.0 148"/><rect class="rt-box"  x="286.0" y="150" width="118" height="52" rx="7" stroke="#3C4A6E"/><text class="rt-lab" x="345.0" y="172" text-anchor="middle" fill="#DDE5F5">BOTH</text><text class="rt-sub" x="345.0" y="189" text-anchor="middle">cross-checked</text><path class="rt-line" d="M280.0 112 C 280.0 132, 345.0 128, 345.0 148"/><rect class="rt-box"  x="416.0" y="150" width="118" height="52" rx="7" stroke="#C2708A"/><text class="rt-lab" x="475.0" y="172" text-anchor="middle" fill="#C2708A">DECLINE</text><text class="rt-sub" x="475.0" y="189" text-anchor="middle">no evidence</text><path class="rt-line" d="M280.0 112 C 280.0 132, 475.0 128, 475.0 148"/>
+  <text class="rt-foot" x="280.0" y="232" text-anchor="middle">EVERY ROUTE LOGGED WITH REASONING, SQL, PASSAGES AND LATENCY</text>
+</svg>
+          <p class="figcap">Each query gets one routing decision before any tool runs, and the decision is surfaced above the answer so a reviewer reads the system's reasoning first. Four tool failure modes are modelled separately, so “this supplier does not exist” and “I could not check whether it exists” never collapse into the same empty result.</p>
+        </div>
+
+        <details class="more">
+          <summary>How it was built <span>6 decisions</span></summary>
+          <ol class="points">
+            <li>
+              <span class="step">Pre-registering the answer key</span>
+              <p>I committed the routing ground-truth rule and the labelled 24-question evaluation set to version control <strong style="color:var(--text)">before writing the router</strong>, so the reported accuracy couldn't be quietly fitted to whatever the system turned out to do. Routing went from a 75% baseline to <strong style="color:var(--text)">88–92%</strong> through two measured prompt changes, with the before-and-after score recorded in each commit message.</p>
+            </li>
+            <li>
+              <span class="step">Reporting a range, not a best run</span>
+              <p>Three of 24 questions flipped between runs, worth 4.2 percentage points each, so the headline figure is a range across five runs rather than the best one. Two evaluation questions turned out to be mislabelled and I corrected them with written reasoning. A third failure I left counted as a miss, because fixing it needed a real system change rather than a relabel.</p>
+            </li>
+            <li>
+              <span class="step">Refusing the impressive option</span>
+              <p>Text-to-SQL passed a pre-registered 25-question reliability spike at 25/25 — and I rejected it anyway, because one query reached a correct answer by an unsound method. It was replaced with a fixed catalogue of <strong style="color:var(--text)">eight parameterised queries</strong>: less question coverage, but every path is reviewable. In a system where a wrong number triggers a supplier corrective action, that trade is worth making. SQL injection is eliminated structurally through driver-level parameter binding rather than input sanitisation.</p>
+            </li>
+            <li>
+              <span class="step">Catching it inventing evidence</span>
+              <p>A prompt improvement introduced a regression: the router began fabricating evidence for a supplier that doesn't exist. Constraining the prompt with the real entity list took decline accuracy to <strong style="color:var(--text)">5/5</strong>. Separately, the trace layer revealed five of six retrieved passages coming from the wrong supplier's report — a defect that passage counts alone had completely concealed.</p>
+            </li>
+            <li>
+              <span class="step">Data built to be falsifiable</span>
+              <p>A reproducible 24-month synthetic dataset — 10 suppliers, 50 parts, 4,725 defect events, 13 reports — with five deliberately planted patterns providing verifiable ground truth. It includes a paired case where two suppliers show <strong style="color:var(--text)">statistically identical defect-rate increases requiring opposite responses</strong>: one a genuine process degradation, one a measurement artefact. That makes single-source failure demonstrable rather than theoretical.</p>
+            </li>
+            <li>
+              <span class="step">Running it in production</span>
+              <p>Deployment footprint cut <strong style="color:var(--text)">78%, from 476 MB to 107 MB</strong>, by migrating vector storage from ChromaDB to Postgres pgvector against a 512 MB platform limit — verified behaviourally by re-running the retrieval suite and confirming cosine distances matched to four decimal places. Routing and execution are split across separate endpoints so the decision surfaces seconds before tool results complete. Git history was audited for exposed secrets before open-sourcing.</p>
+            </li>
+          </ol>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ 04 EARLY-WARNING DETECTION ═══ -->
+  <section class="sec" id="plant">
+    <div class="shell sec-in">
+      <div class="num">04</div>
+      <div>
+        <div class="hd">
+          <p class="eyebrow">Deployed · Early-warning detection</p>
+          <h2>Early warning that asks before it acts</h2>
+          <p class="sub">Plant Health &amp; Root-Cause Agent — an early-warning system on process data. It raises one calibrated alert instead of a flood of alarms, proposes a cause only when the evidence supports one, and waits for a supervisor to approve.</p>
+        </div>
+        <div class="cover">
+          <div class="cover-top"><span class="state on">Live · Deployed</span><span class="cover-date">Sep–Oct 2026</span></div>
+          <div class="cover-body">
+            <div class="cover-fig"><b>95.6%</b><span>Of fault runs detected at about one false alert a day, on a sealed test set run once. The plant is simulated: the Tennessee Eastman benchmark</span></div>
+            <div class="cover-links">
+              <a class="btn btn-fill" href="https://plant-health-rca-agent.vercel.app" target="_blank" rel="noopener">Live demo</a>
+              <a class="btn btn-ghost" href="https://github.com/rajkhatri08/plant-health-rca-agent" target="_blank" rel="noopener"><svg class="icon"><use href="#i-gh"/></svg> Code</a>
+            </div>
+          </div>
+          <p class="cover-note rag-note">Replays two plant episodes with precomputed diagnoses: episode 2 ends in a full diagnosis, episode 1 in an honest decline. The free server can take about a minute to wake.</p>
+          <p class="cover-stack">Python · scikit-learn · LangGraph · Gemini · FastAPI</p>
+        </div>
+
+        <details class="more">
+          <summary>The full case study <span>method, results, limits</span></summary>
+          <div class="case">
           <div class="case-row">
             <h3 class="case-k"><span>01</span>The problem</h3>
             <div class="case-v">
@@ -1048,174 +1685,35 @@ p, li, figcaption{ text-wrap:pretty; }
             </div>
           </div>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══ 03 AGENT ═══ -->
-  <section class="sec" id="agent">
-    <div class="shell sec-in">
-      <div class="num">03</div>
-      <div>
-        <div class="hd">
-          <p class="eyebrow">Deployed · Agentic retrieval</p>
-          <h2>An agent that decides, then declines</h2>
-          <p class="sub">Supplier Quality Risk Agent — routes a supplier question to structured defect data, to corrective-action documents, to both, or to neither. The last option is the one that matters.</p>
-        </div>
-        <div class="cover">
-          <div class="cover-top"><span class="state on">Live · Deployed</span><span class="cover-date">Sep 2026 · 16 days · 11 phases</span></div>
-          <div class="cover-body">
-            <div class="cover-fig"><b>88–92%</b><span>Routing accuracy on a pre‑registered 24-question set, reported across five runs</span></div>
-            <div class="cover-links">
-              <a class="btn btn-fill" href="https://supplier-quality-agent.vercel.app" target="_blank" rel="noopener">Try the agent</a>
-              <a class="btn btn-ghost" href="https://github.com/rajkhatri08/supplier-quality-agent" target="_blank" rel="noopener"><svg class="icon"><use href="#i-gh"/></svg> Code</a>
-              <a class="btn btn-ghost" href="https://supplier-quality-agent.onrender.com/docs" target="_blank" rel="noopener"><svg class="icon"><use href="#i-out"/></svg> API docs</a>
-            </div>
-          </div>
-          <p class="cover-stack">Python · FastAPI · Gemini · Postgres + pgvector · Render · Neon · Vercel · synthetic data, no proprietary records</p>
-        </div>
-
-        <div class="dia-pair"><svg class="dia" viewBox="0 0 560 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Routing diagram: an incoming question is routed to SQL, documents, both, or declined when neither source can support an answer">
-  <text class="rt-cap" x="20" y="26">ONE DECISION PER QUERY &#183; ROUTE, THEN ANSWER</text>
-  <rect class="rt-q" x="130.0" y="58" width="300" height="46" rx="7"/>
-  <text class="rt-qt" x="280.0" y="86" text-anchor="middle">INCOMING QUESTION</text>
-  <rect class="rt-box"  x="26.0" y="150" width="118" height="52" rx="7" stroke="#3C4A6E"/><text class="rt-lab" x="85.0" y="172" text-anchor="middle" fill="#DDE5F5">SQL</text><text class="rt-sub" x="85.0" y="189" text-anchor="middle">defect records</text><path class="rt-line" d="M280.0 112 C 280.0 132, 85.0 128, 85.0 148"/><rect class="rt-box"  x="156.0" y="150" width="118" height="52" rx="7" stroke="#3C4A6E"/><text class="rt-lab" x="215.0" y="172" text-anchor="middle" fill="#DDE5F5">DOCS</text><text class="rt-sub" x="215.0" y="189" text-anchor="middle">8D reports</text><path class="rt-line" d="M280.0 112 C 280.0 132, 215.0 128, 215.0 148"/><rect class="rt-box"  x="286.0" y="150" width="118" height="52" rx="7" stroke="#3C4A6E"/><text class="rt-lab" x="345.0" y="172" text-anchor="middle" fill="#DDE5F5">BOTH</text><text class="rt-sub" x="345.0" y="189" text-anchor="middle">cross-checked</text><path class="rt-line" d="M280.0 112 C 280.0 132, 345.0 128, 345.0 148"/><rect class="rt-box"  x="416.0" y="150" width="118" height="52" rx="7" stroke="#C2708A"/><text class="rt-lab" x="475.0" y="172" text-anchor="middle" fill="#C2708A">DECLINE</text><text class="rt-sub" x="475.0" y="189" text-anchor="middle">no evidence</text><path class="rt-line" d="M280.0 112 C 280.0 132, 475.0 128, 475.0 148"/>
-  <text class="rt-foot" x="280.0" y="232" text-anchor="middle">EVERY ROUTE LOGGED WITH REASONING, SQL, PASSAGES AND LATENCY</text>
-</svg>
-          <p class="figcap">Each query gets one routing decision before any tool runs, and the decision is surfaced above the answer so a reviewer reads the system's reasoning first. Four tool failure modes are modelled separately, so “this supplier does not exist” and “I could not check whether it exists” never collapse into the same empty result.</p>
-        </div>
-
-        <details class="more">
-          <summary>How it was built <span>6 decisions</span></summary>
-          <ol class="points">
-            <li>
-              <span class="step">Pre-registering the answer key</span>
-              <p>I committed the routing ground-truth rule and the labelled 24-question evaluation set to version control <strong style="color:var(--text)">before writing the router</strong>, so the reported accuracy couldn't be quietly fitted to whatever the system turned out to do. Routing went from a 75% baseline to <strong style="color:var(--text)">88–92%</strong> through two measured prompt changes, with the before-and-after score recorded in each commit message.</p>
-            </li>
-            <li>
-              <span class="step">Reporting a range, not a best run</span>
-              <p>Three of 24 questions flipped between runs, worth 4.2 percentage points each, so the headline figure is a range across five runs rather than the best one. Two evaluation questions turned out to be mislabelled and I corrected them with written reasoning. A third failure I left counted as a miss, because fixing it needed a real system change rather than a relabel.</p>
-            </li>
-            <li>
-              <span class="step">Refusing the impressive option</span>
-              <p>Text-to-SQL passed a pre-registered 25-question reliability spike at 25/25 — and I rejected it anyway, because one query reached a correct answer by an unsound method. It was replaced with a fixed catalogue of <strong style="color:var(--text)">eight parameterised queries</strong>: less question coverage, but every path is reviewable. In a system where a wrong number triggers a supplier corrective action, that trade is worth making. SQL injection is eliminated structurally through driver-level parameter binding rather than input sanitisation.</p>
-            </li>
-            <li>
-              <span class="step">Catching it inventing evidence</span>
-              <p>A prompt improvement introduced a regression: the router began fabricating evidence for a supplier that doesn't exist. Constraining the prompt with the real entity list took decline accuracy to <strong style="color:var(--text)">5/5</strong>. Separately, the trace layer revealed five of six retrieved passages coming from the wrong supplier's report — a defect that passage counts alone had completely concealed.</p>
-            </li>
-            <li>
-              <span class="step">Data built to be falsifiable</span>
-              <p>A reproducible 24-month synthetic dataset — 10 suppliers, 50 parts, 4,725 defect events, 13 reports — with five deliberately planted patterns providing verifiable ground truth. It includes a paired case where two suppliers show <strong style="color:var(--text)">statistically identical defect-rate increases requiring opposite responses</strong>: one a genuine process degradation, one a measurement artefact. That makes single-source failure demonstrable rather than theoretical.</p>
-            </li>
-            <li>
-              <span class="step">Running it in production</span>
-              <p>Deployment footprint cut <strong style="color:var(--text)">78%, from 476 MB to 107 MB</strong>, by migrating vector storage from ChromaDB to Postgres pgvector against a 512 MB platform limit — verified behaviourally by re-running the retrieval suite and confirming cosine distances matched to four decimal places. Routing and execution are split across separate endpoints so the decision surfaces seconds before tool results complete. Git history was audited for exposed secrets before open-sourcing.</p>
-            </li>
-          </ol>
         </details>
       </div>
     </div>
   </section>
 
-  <!-- ═══ 04 THE SYSTEM ═══ -->
-  <section class="sec" id="system">
-    <div class="shell sec-in">
-      <div class="num">04</div>
-      <div>
-        <div class="hd">
-          <p class="eyebrow">Deployed · RAG &amp; governance</p>
-          <h2>Governed RAG: an answer you can audit</h2>
-          <p class="sub">Source-Governed RAG — a retrieval system over regulatory documents where a source's approval status and review date, not its similarity score, decide how far an answer can be trusted.</p>
-        </div>
-        <div class="cover">
-          <div class="cover-top"><span class="state on">Live · Deployed</span><span class="cover-date">Aug 2026 · design through deployment</span></div>
-          <div class="cover-body">
-            <div class="cover-fig"><b>78→95%</b><span>Retrieval accuracy after replacing fixed-size chunking with document-structure chunking</span></div>
-            <div class="cover-links">
-              <a class="btn btn-fill" href="https://compliance-dashboard-omega-amber.vercel.app" target="_blank" rel="noopener">Open the dashboard</a>
-              <a class="btn btn-ghost" href="https://github.com/rajkhatri08/source-governed-rag" target="_blank" rel="noopener"><svg class="icon"><use href="#i-gh"/></svg> Backend</a>
-              <a class="btn btn-ghost" href="https://github.com/rajkhatri08/compliance-dashboard" target="_blank" rel="noopener"><svg class="icon"><use href="#i-gh"/></svg> Dashboard</a>
-            </div>
-          </div>
-          <p class="cover-note rag-note">Try “How long do we have to report a data breach?”: the expired policy ranks first, so the answer comes back SILVER with that source named. The free server can take about a minute to wake.</p>
-          <p class="cover-stack">Python · FastAPI · ChromaDB · PostgreSQL · Next.js · MiniLM embeddings via ONNX runtime · three services</p>
-        </div>
-
-        <div class="stage" data-n="!">
-          <div class="viz"><svg class="dia" viewBox="0 0 560 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The README's own example. Asked how long a breach can go unreported, semantic search ranks an expired retention policy first, at distance 0.743, above GDPR Article 33 at 0.894. The answer still comes back and names the expired source, but its trust tier drops to SILVER.">
-  <text class="gv-cap" x="20" y="24">SIMILARITY RANKS. GOVERNANCE SETS THE TIER.</text>
-  <text class="gv-status" x="20" y="41">“HOW LONG DO WE HAVE TO REPORT A DATA BREACH?” · DISTANCE, LOWER = CLOSER</text>
-  <text class="gv-name" x="20" y="69">RETENTION POLICY v1.0</text><rect class="gv-track" x="196" y="57" width="300" height="13" rx="3"/><rect class="gv-bar veto" x="196" y="57" width="229" height="13" rx="3"/><text class="gv-score" x="504" y="68">0.743</text><text class="gv-status veto" x="196" y="87">RANKED FIRST · REVIEW LAPSED 2023 · SAYS 30 DAYS</text>
-  <text class="gv-name" x="20" y="114">GDPR ART. 33</text><rect class="gv-track" x="196" y="102" width="300" height="13" rx="3"/><rect class="gv-bar gold" x="196" y="102" width="153" height="13" rx="3"/><text class="gv-score" x="504" y="113">0.894</text><text class="gv-status gold" x="196" y="132">APPROVED · CURRENT · SAYS 72 HOURS</text>
-  <line class="gv-rule" x1="20" y1="149" x2="540" y2="149"/>
-  <text class="gv-name" x="20" y="174">TIER</text><rect class="gv-badge" x="196" y="161" width="58" height="18" rx="3"/><text class="gv-badge-t" x="225" y="173.5" text-anchor="middle">SILVER</text><text class="gv-status" x="266" y="173">ANSWERED, WITH THE EXPIRED SOURCE NAMED</text>
-</svg>
-            <p class="figcap">The README’s own example. Semantic search puts an expired retention policy first. The answer still uses it, but names it and drops to SILVER; a never-approved draft would cap it at BRONZE, however close the match. Bars show how far each distance falls under the system’s 1.2 relevance cutoff.</p>
-          </div>
-          <div class="txt">
-            <span class="step">THE FAILURE MODE</span>
-            <p>Semantic search will confidently answer from an expired internal policy if it happens to be the closest match. I reproduced exactly that: a lapsed document outranking current regulation on similarity, returning a deadline that would place an organisation in breach.</p>
-            <p style="margin-top:14px">So approval status and review date act as a <strong style="color:var(--text)">veto on trust, not a weighted score</strong>: however close the match, an expired source caps the answer at SILVER and an unapproved one at BRONZE. That’s why the best-scoring match in the whole evaluation set is still BRONZE: its source was never approved.</p>
-          </div>
-        </div>
-
-        <details class="more">
-          <summary>How it was built <span>pipeline + 4 decisions</span></summary>
-          <div class="dia-pair"><svg class="dia" viewBox="0 0 560 150" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Six-stage query pipeline: ingest, embed, retrieve, govern, generate, audit — each stage independently testable">
-    <text class="pg-cap" x="20" y="24">SIX-STAGE QUERY PIPELINE · EACH STAGE INDEPENDENTLY TESTABLE</text>
-    <rect class="pg-box" x="20" y="44" width="78" height="42" rx="6"/><text class="pg-t" x="59.0" y="69" text-anchor="middle">INGEST</text><path class="pg-arrow" d="M101 65 L111 65 M107 61.5 L111 65 L107 68.5"/><rect class="pg-box" x="114" y="44" width="78" height="42" rx="6"/><text class="pg-t" x="153.0" y="69" text-anchor="middle">EMBED</text><path class="pg-arrow" d="M195 65 L205 65 M201 61.5 L205 65 L201 68.5"/><rect class="pg-box" x="208" y="44" width="78" height="42" rx="6"/><text class="pg-t" x="247.0" y="69" text-anchor="middle">RETRIEVE</text><path class="pg-arrow" d="M289 65 L299 65 M295 61.5 L299 65 L295 68.5"/><rect class="pg-box hot" x="302" y="44" width="78" height="42" rx="6"/><text class="pg-t hot" x="341.0" y="69" text-anchor="middle">GOVERN</text><path class="pg-arrow" d="M383 65 L393 65 M389 61.5 L393 65 L389 68.5"/><rect class="pg-box" x="396" y="44" width="78" height="42" rx="6"/><text class="pg-t" x="435.0" y="69" text-anchor="middle">GENERATE</text><path class="pg-arrow" d="M477 65 L487 65 M483 61.5 L487 65 L483 68.5"/><rect class="pg-box hot" x="490" y="44" width="78" height="42" rx="6"/><text class="pg-t hot" x="529.0" y="69" text-anchor="middle">AUDIT</text>
-    <line class="pg-brace" x1="272" y1="96" x2="380" y2="96"/>
-    <text class="pg-note" x="326" y="114" text-anchor="middle">TRUST DECISIONS</text>
-    <text class="pg-note dim" x="326" y="128" text-anchor="middle">recorded, not inferred</text>
-  </svg>
-            <p class="figcap">Six-stage query pipeline — ingest, embed, retrieve, govern, generate, audit. Governance and audit are enforced stages rather than post-hoc checks; each stage is independently testable and every response carries its own provenance.</p>
-          </div>
-          <ol class="points">
-            <li>
-              <span class="step">Retrieval quality</span>
-              <p>Accuracy went from <strong style="color:var(--text)">78% to 95%</strong> on the labelled set by replacing fixed-size character chunking with document-structure chunking. I found the cause by reading the retrieved text rather than tuning prompts: character windows were truncating enumerated legal clauses before the subsection containing the answer. Regex lookahead splitting now keeps whole provisions with their headings intact.</p>
-            </li>
-            <li>
-              <span class="step">Evaluation</span>
-              <p>A 23-question hand-labelled set, deliberately small and adversarial rather than broad. It spans answerable, out-of-corpus and conflicted cases, with plausible negatives built to provoke false confidence. <strong style="color:var(--text)">It's an edge-case audit, not a scale benchmark</strong>, and the accuracy figures should be read that way; the next step is running it against a larger uncurated corpus.</p>
-              <p style="margin-top:14px">Within that set I swept every similarity threshold from 0.80 to 1.50, measured a 73.9% accuracy ceiling for distance-based confidence, and <strong style="color:var(--text)">removed the feature</strong> rather than ship an unreliable signal. Grounding was verified by querying a fact the model knows but the corpus doesn't, and confirming refusal.</p>
-            </li>
-            <li>
-              <span class="step">Audit trail</span>
-              <p>Every request writes timestamp, tier, reasoning, sources, distances and warnings to PostgreSQL. Any decision is reconstructable months later. Document text lives on disk; all governance state lives in the database, giving one source of truth for trust decisions. The service exposes eight FastAPI endpoints with schema validation and generated OpenAPI docs.</p>
-            </li>
-            <li>
-              <span class="step">Running it in production</span>
-              <p>First deploy failed: 2&nbsp;GB of GPU libraries on a 512&nbsp;MB instance. Swapping to an equivalent ONNX runtime cut the footprint by roughly <strong style="color:var(--text)">96%</strong>, verified behaviour-identical before shipping. Evaluation runtime went from <strong style="color:var(--text)">4.5 minutes to 2 seconds</strong> through result caching keyed to invalidate on configuration change. Audit logging moved off the filesystem to PostgreSQL, because ephemeral instances erase runtime writes on restart. Infrastructure failures are also separated from model refusals, so a provider outage can't corrupt an accuracy measurement.</p>
-            </li>
-          </ol>
-        </details>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══ BUILDING NOW ═══ -->
+  <!-- ═══ IN PROGRESS ═══ -->
   <section class="sec sec-now" id="now">
     <div class="shell sec-in">
-      <div class="num">Next</div>
+      <div class="num">Now</div>
       <div>
         <div class="hd">
-          <p class="eyebrow">Building now · Computer vision</p>
-          <h2>WeldPilot: weld monitoring from camera frames</h2>
-          <p class="sub">Real-time TIG weld monitoring: detect a fault early, name its likely cause and suggest an action to the operator. Advisory only — it never controls the welder.</p>
+          <p class="eyebrow">In progress</p>
+          <h2>What I’m working on now</h2>
+          <p class="sub">A finance early-warning system, and a survey paper on the question behind section 02: which sources should a model believe?</p>
         </div>
-        <div class="grid one">
+        <div class="grid">
           <article class="card now-card">
-            <div class="card-h"><span class="state">In progress · Since Oct 2026</span></div>
-            <p class="top">An early build, and deliberately data-first: no model has been trained yet. What exists so far is the part that decides whether later results can be trusted.</p>
-            <ul class="now-list">
-              <li><b>Session-level splits</b><span>Data is split by welding session, not by frame, with a leak test that runs on the real index.</span></li>
-              <li><b>Duplicate audit</b><span>A perceptual-hash audit checks for duplicate frames leaking across splits.</span></li>
-              <li><b>Onset marking</b><span>Commands for marking fault onset blind, so how early a detection comes can be measured later.</span></li>
-            </ul>
-            <div class="pills"><span class="pill">Python</span><span class="pill">pytest</span><span class="pill">CI</span><span class="pill next">Edge target: TI AM62A</span></div>
-            <div class="card-f"><svg class="icon"><use href="#i-out"/></svg> <a class="tl" href="https://github.com/rajkhatri08/weldpilot" target="_blank" rel="noopener">github.com/rajkhatri08/weldpilot</a></div>
+            <div class="card-h"><span class="state">In progress · Since Dec 2026</span></div>
+            <h3>Finance Early Warning System</h3>
+            <p class="top">A proactive early-warning system for financial risk: amber/green signal triggers raised before a problem surfaces, not after it.</p>
+            <p>I started by studying how existing early-warning systems work. The build has been under way since December 2026, and there are no results to report yet.</p>
+            <div class="pills"><span class="pill">Financial risk</span><span class="pill">Early-warning signals</span><span class="pill next">Results to follow</span></div>
+          </article>
+          <article class="card now-card">
+            <div class="card-h"><span class="state">In preparation</span></div>
+            <h3>Who Should the Model Believe?</h3>
+            <p class="top">A survey of source governance and faithful attribution in retrieval-augmented LLMs.</p>
+            <p>A review paper on how retrieval-augmented systems decide which sources to trust, and how their answers are attributed to those sources.</p>
+            <div class="pills"><span class="pill">Review paper</span><span class="pill">RAG</span><span class="pill">Source governance</span></div>
           </article>
         </div>
       </div>
@@ -1232,8 +1730,8 @@ p, li, figcaption{ text-wrap:pretty; }
           <h2>Grounding, before it was an AI problem</h2>
           <p class="sub">Before I applied it to retrieval, I had to prove a statistical claim against physical reality on a factory floor. Same discipline, different medium: a falsifiable hypothesis, an explicit method, and an external check the model can't fake.</p>
         </div>
-        <p class="figcap" style="margin:0 0 var(--s4);max-width:66ch">Why this sits on a GenAI portfolio: retrieval grounding and root-cause diagnosis are the same discipline. Both start from a claim that looks convincing, and both are only worth anything once something outside the system — a gauge, a cited source — agrees with it. The plant-health agent in section 02 automates the hypothesis step of this same process, and still asks a person before anything happens.</p>
-        <p class="run">TATA MOTORS &nbsp;·&nbsp; INDUSTRIAL TRAINEE — DATA ANALYTICS &nbsp;·&nbsp; JUL–AUG 2026 &nbsp;·&nbsp; PANTNAGAR, UTTARAKHAND &nbsp;·&nbsp; BODY-IN-WHITE QUALITY</p>
+        <p class="figcap" style="margin:0 0 var(--s4);max-width:66ch">Why this sits on a GenAI portfolio: retrieval grounding and root-cause diagnosis are the same discipline. Both start from a claim that looks convincing, and both are only worth anything once something outside the system — a gauge, a cited source — agrees with it. The early-warning agent in section 04 automates the hypothesis step of this same process, and still asks a person before anything happens.</p>
+        <p class="run">Tata Motors · Industrial Trainee — Data Analytics · Jul–Aug 2026 · Pantnagar, Uttarakhand · Body-in-white quality</p>
 
         <div class="stage" data-n="01">
           <div class="viz"><svg class="panel" viewBox="0 0 520 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="INSPECTION READINGS · NO PATTERN VISIBLE">
@@ -1247,7 +1745,7 @@ p, li, figcaption{ text-wrap:pretty; }
       <text class="p-cap" x="44" y="194">INSPECTION READINGS · NO PATTERN VISIBLE</text>
     </svg></div>
           <div class="txt">
-            <span class="step">01 — PROBLEM</span>
+            <span class="step">Problem</span>
             <p>A long-standing body-in-white quality issue in the weld shop. No labelled dataset, no schema — inspection records collected for compliance, not analysis.</p>
           </div>
         </div>
@@ -1264,7 +1762,7 @@ p, li, figcaption{ text-wrap:pretty; }
       <text class="p-cap" x="44" y="194">REGRESSION vs TIME ON LINE · HYPOTHESIS TESTED</text>
     </svg></div>
           <div class="txt">
-            <span class="step">02 — METHOD</span>
+            <span class="step">Method</span>
             <p>Linear regression with R² confidence scoring on the inspection records, with every hypothesis falsifiable by design: if a cause on the line were responsible, the pattern would track time on the line. The regression's job was to rule causes in or out, not just describe the data.</p>
           </div>
         </div>
@@ -1281,7 +1779,7 @@ p, li, figcaption{ text-wrap:pretty; }
       <text class="p-cap" x="44" y="194">PREDICTION vs GAUGE · CONFIRMED BY MEASUREMENT</text>
     </svg></div>
           <div class="txt">
-            <span class="step">03 — VALIDATION</span>
+            <span class="step">Validation</span>
             <p>Before presenting anything, I measured the parts physically on the line, and the gauge agreed with what the regression predicted. A model that agrees with itself proves nothing; this one had to agree with a gauge.</p>
           </div>
         </div>
@@ -1298,7 +1796,7 @@ p, li, figcaption{ text-wrap:pretty; }
       <text class="p-cap" x="44" y="194">CONTAINMENT APPLIED · BACK INSIDE SPEC</text>
     </svg></div>
           <div class="txt">
-            <span class="step">04 — DELIVERY</span>
+            <span class="step">Delivery</span>
             <p>A containment procedure that needed no production stoppage, a dashboard for ongoing quality monitoring, and a technical report benchmarked against DFMEA and Six Sigma.</p>
             <p style="margin-top:14px">I then <strong style="color:var(--text)">presented the findings to plant leadership and quality stakeholders</strong>, and defended the method under questioning — including alternative explanations I had already tested and ruled out. Translating a statistical result into a decision a cross-functional plant team would act on was as much of the work as the analysis.</p>
           </div>
@@ -1347,19 +1845,19 @@ p, li, figcaption{ text-wrap:pretty; }
         <div class="cols">
           <div>
             <h3>GenAI &amp; agents</h3>
-            <div><span class="pill">LLM tool use</span><span class="pill">LangGraph</span><span class="pill">Agentic routing</span><span class="pill">Gemini</span><span class="pill">RAG pipelines</span><span class="pill">Retrieval-augmented generation</span><span class="pill">Vector search (pgvector, ChromaDB)</span><span class="pill">Sentence embeddings (MiniLM)</span><span class="pill">NLP</span><span class="pill">Grounded generation</span><span class="pill">Refusal constraints</span><span class="pill">Retrieval evaluation</span><span class="pill">Prompt regression testing</span><span class="pill">Faithfulness checking</span><span class="pill">LLM safety testing</span></div>
-          </div>
-          <div>
-            <h3>ML &amp; statistics</h3>
-            <div><span class="pill">Python</span><span class="pill">SQL</span><span class="pill">scikit-learn</span><span class="pill">pandas</span><span class="pill">NumPy</span><span class="pill">SciPy</span><span class="pill">PCA process monitoring (T² / SPE)</span><span class="pill">Fault detection</span><span class="pill">Bootstrap intervals</span><span class="pill">Statistical modelling</span><span class="pill">Hypothesis testing</span><span class="pill">Linear regression</span></div>
-          </div>
-          <div>
-            <h3>Backend &amp; deployment</h3>
-            <div><span class="pill">FastAPI</span><span class="pill">Pydantic</span><span class="pill">SQLAlchemy</span><span class="pill">PostgreSQL</span><span class="pill">Supabase</span><span class="pill">REST API design</span><span class="pill">Next.js</span><span class="pill">pgvector</span><span class="pill">Render</span><span class="pill">Vercel</span><span class="pill">Neon</span><span class="pill">pytest</span><span class="pill">GitHub Actions CI</span><span class="pill">Git</span></div>
+            <div><span class="pill">LLM tool use</span><span class="pill">LangGraph</span><span class="pill">Agentic routing</span><span class="pill">Gemini</span><span class="pill">RAG pipelines</span><span class="pill">Retrieval-augmented generation</span><span class="pill">Vector search (pgvector, ChromaDB)</span><span class="pill">Sentence embeddings (MiniLM)</span><span class="pill">NLP</span><span class="pill">Grounded answers with citations</span><span class="pill">Refusal constraints</span><span class="pill">Structured extraction</span><span class="pill">Retrieval evaluation</span><span class="pill">Prompt regression testing</span><span class="pill">Prompt-injection testing</span><span class="pill">Faithfulness checking</span><span class="pill">LLM safety testing</span></div>
           </div>
           <div>
             <h3>Governance &amp; evaluation</h3>
-            <div><span class="pill">AI governance</span><span class="pill">Pre-registered evaluation</span><span class="pill">Sealed test sets</span><span class="pill">Human-in-the-loop approval</span><span class="pill">Compliance &amp; audit</span><span class="pill">Risk classification</span><span class="pill">Evaluation-set design</span><span class="pill">DFMEA</span><span class="pill">Six Sigma</span><span class="pill">Root-cause analysis</span></div>
+            <div><span class="pill">AI governance</span><span class="pill">Compliance &amp; audit</span><span class="pill">Source approval &amp; review dates</span><span class="pill">Audit trails</span><span class="pill">Append-only change history</span><span class="pill">Human-in-the-loop approval</span><span class="pill">Policy-vs-regulation checks</span><span class="pill">Risk classification</span><span class="pill">Pre-registered evaluation</span><span class="pill">Sealed test sets</span><span class="pill">Evaluation-set design</span><span class="pill">Trust tiers</span></div>
+          </div>
+          <div>
+            <h3>Data &amp; ML</h3>
+            <div><span class="pill">Python</span><span class="pill">SQL</span><span class="pill">pandas</span><span class="pill">NumPy</span><span class="pill">SciPy</span><span class="pill">scikit-learn</span><span class="pill">Anomaly detection (PCA, T² / SPE)</span><span class="pill">Time-series alert logic</span><span class="pill">Statistical modelling</span><span class="pill">Bootstrap intervals</span><span class="pill">Hypothesis testing</span><span class="pill">Linear regression</span><span class="pill">Root-cause analysis</span></div>
+          </div>
+          <div>
+            <h3>Backend &amp; deployment</h3>
+            <div><span class="pill">FastAPI</span><span class="pill">Pydantic</span><span class="pill">SQLAlchemy</span><span class="pill">Alembic migrations</span><span class="pill">PostgreSQL</span><span class="pill">pgvector</span><span class="pill">Supabase</span><span class="pill">REST API design</span><span class="pill">Next.js</span><span class="pill">pytest</span><span class="pill">GitHub Actions CI</span><span class="pill">Render</span><span class="pill">Vercel</span><span class="pill">Neon</span><span class="pill">Git</span></div>
           </div>
         </div>
       </div>
@@ -1374,14 +1872,14 @@ p, li, figcaption{ text-wrap:pretty; }
         <div class="reach-main">
           <p class="eyebrow">Contact</p>
           <h2 style="margin-bottom:16px">Let's talk</h2>
-          <p class="sub">Open to <strong style="color:var(--text)">GenAI and applied AI engineering</strong> roles — retrieval systems, industrial AI, evaluation and AI governance. Based in Uttarakhand, India — remote, hybrid or on-site, and willing to relocate.</p>
+          <p class="sub">Open to <strong style="color:var(--text)">GenAI and applied AI engineering</strong> roles — retrieval and agent systems, AI risk and governance, early-warning analytics and evaluation. Based in Uttarakhand, India — remote, hybrid or on-site, and willing to relocate.</p>
           <ul class="when">
             <li><span class="when-k">From Jan 2027</span><span class="when-v"><b>Full-time internship</b> — with scheduled university exam leave</span></li>
             <li><span class="when-k">From Jun 2027</span><span class="when-v"><b>Full-time</b> — immediate joiner on graduation</span></li>
           </ul>
           <div class="reach-links">
             <a class="btn btn-fill" href="mailto:rajkhatrigbpuat@gmail.com"><svg class="icon"><use href="#i-mail"/></svg> Email me</a>
-            <a class="btn btn-ghost" href="resume.pdf?v=4" target="_blank" rel="noopener"><svg class="icon"><use href="#i-doc"/></svg> Résumé (PDF)</a>
+            <a class="btn btn-ghost" href="resume.pdf?v=5" target="_blank" rel="noopener"><svg class="icon"><use href="#i-doc"/></svg> Résumé (PDF)</a>
           </div>
           <div class="reach-row">
             <a class="chip-link" href="tel:+917252091514"><svg class="icon"><use href="#i-phone"/></svg> +91&nbsp;72520&nbsp;91514</a>
@@ -1392,7 +1890,7 @@ p, li, figcaption{ text-wrap:pretty; }
         </div>
         <figure class="reach-card">
           <img class="portrait" src="me.jpg?v=2" width="440" height="440" loading="lazy" decoding="async" alt="Raj Khatri">
-          <figcaption><b>Raj Khatri</b><span>Applied AI engineering</span><span>Pantnagar, India</span><span class="mail">rajkhatrigbpuat@gmail.com</span></figcaption>
+          <figcaption><b>Raj Khatri</b><span>GenAI engineering</span><span>Pantnagar, India</span><span class="mail">rajkhatrigbpuat@gmail.com</span></figcaption>
         </figure>
       </div>
     </div>
@@ -1402,13 +1900,13 @@ p, li, figcaption{ text-wrap:pretty; }
 
 <footer>
   <div class="shell foot">
-    <span>&copy; <span id="yr">2026</span> RAJ KHATRI</span>
+    <span>&copy; <span id="yr">2026</span> Raj Khatri</span>
     <div class="foot-rail">
       <a class="ib" href="https://www.linkedin.com/in/rajkhatri2295/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon"><use href="#i-in"/></svg></a>
       <a class="ib" href="https://github.com/rajkhatri08" target="_blank" rel="noopener" aria-label="GitHub"><svg class="icon"><use href="#i-gh"/></svg></a>
       <a class="ib" href="mailto:rajkhatrigbpuat@gmail.com" aria-label="Email"><svg class="icon"><use href="#i-mail"/></svg></a>
     </div>
-    <span>MEASURED, NOT ASSUMED</span>
+    <span class="motto">Measured, not assumed.</span>
   </div>
 </footer>
 
@@ -1423,9 +1921,9 @@ p, li, figcaption{ text-wrap:pretty; }
      is warm by the time a visitor clicks through. Fire-and-forget: no layout
      reads, no listeners, and a failure is silent. */
   [
-    'https://plant-health-api.onrender.com/health',
-    'https://supplier-quality-agent.onrender.com/docs',
-    'https://source-governed-rag.onrender.com/docs'
+    'https://source-governed-rag-us.onrender.com/health',
+    'https://supplier-quality-agent-us.onrender.com/health',
+    'https://plant-health-api.onrender.com/health'
   ].forEach(function (u) {
     try { fetch(u, { mode: 'no-cors', cache: 'no-store' }).catch(function () {}); } catch (err) {}
   });
